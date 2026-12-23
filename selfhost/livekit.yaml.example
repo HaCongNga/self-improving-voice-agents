@@ -1,0 +1,16 @@
+# Self-hosted LiveKit server for the demo. Copy to selfhost/livekit.yaml and set a key pair
+# (the same pair goes in .env.local as LIVEKIT_API_KEY / LIVEKIT_API_SECRET).
+# Listens on this machine only (127.0.0.1). From a laptop, use the web phone (port 8090)
+# instead of WebRTC: see the README.
+port: 7880
+bind_addresses: ["127.0.0.1"]
+rtc:
+  tcp_port: 7881
+  port_range_start: 50000
+  port_range_end: 50100
+  use_external_ip: false
+  node_ip: 127.0.0.1
+keys:
+  your-api-key: your-api-secret-at-least-32-characters-long
+logging:
+  level: info

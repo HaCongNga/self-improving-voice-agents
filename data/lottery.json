@@ -1,0 +1,59 @@
+{
+  "note": "Made-up lottery companies, games, draws and tickets for the prize-line demo. Law fields cite their source; every other value is made-up company policy.",
+  "lotteries": {
+    "VN": {
+      "company": "Xổ số Hoa Mai",
+      "game": "Hoa Mai 6/40",
+      "timezone": "Asia/Ho_Chi_Minh",
+      "ticket_price_minor": 10000,
+      "prize_by_matches": {"6": 8000000000, "5": 60000000, "4": 500000, "3": 30000},
+      "retailer_limit_minor": 10000000,
+      "claim_days": 60,
+      "claim_days_source": "Decree 30/2007/ND-CP as amended by Decree 78/2012/ND-CP: prizes must be claimed within 60 days of the result date",
+      "tax": {
+        "kind": "excess_over_threshold",
+        "rate_pct": 10,
+        "threshold_minor": 20000000,
+        "source": "Law on Personal Income Tax 109/2025/QH15, from 1 Jul 2026: 10% on the part of each prize above 20 million dong, per ticket per draw (Decree 253/2026/ND-CP); the lottery company withholds it"
+      },
+      "office": "văn phòng trả thưởng Hoa Mai ở Quận 3",
+      "slots": ["09:00", "10:30", "14:00", "15:30"],
+      "booking_window_days": 14
+    },
+    "US": {
+      "company": "Northwind Lottery",
+      "game": "Northwind Pick 6",
+      "timezone": "America/Chicago",
+      "ticket_price_minor": 200,
+      "prize_by_matches": {"6": 200000000, "5": 2000000, "4": 25000, "3": 1000},
+      "retailer_limit_minor": 60000,
+      "claim_days": 180,
+      "claim_days_source": "company policy (made up); real US lotteries set their own deadline, 90 days to 1 year",
+      "tax": {
+        "kind": "proceeds_over_threshold",
+        "rate_pct": 24,
+        "threshold_minor": 500000,
+        "source": "IRS Instructions for Forms W-2G and 5754 (Rev. 01/2026): withhold 24% of the proceeds (winnings minus the wager) from lotteries when the proceeds are more than $5,000; state tax not included"
+      },
+      "office": "Northwind Lottery claim center on Main Street",
+      "slots": ["09:00", "10:30", "14:00", "15:30"],
+      "booking_window_days": 14
+    }
+  },
+  "draws": [
+    {"market": "VN", "date": "2026-12-20", "numbers": [3, 11, 17, 24, 32, 38]},
+    {"market": "VN", "date": "2026-10-11", "numbers": [7, 13, 19, 25, 31, 37]},
+    {"market": "US", "date": "2026-12-19", "numbers": [4, 9, 15, 22, 30, 36]},
+    {"market": "US", "date": "2026-05-30", "numbers": [2, 8, 14, 21, 27, 33]}
+  ],
+  "tickets": [
+    {"code": "20124471", "market": "VN", "draw": "2026-12-20", "numbers": [3, 11, 17, 24, 32, 40], "demo": "5 numbers: 60.000.000 đồng, taxed, claim at the office"},
+    {"code": "20120583", "market": "VN", "draw": "2026-12-20", "numbers": [3, 5, 9, 11, 21, 24], "demo": "3 numbers: 30.000 đồng, any retailer"},
+    {"code": "20126190", "market": "VN", "draw": "2026-12-20", "numbers": [1, 2, 4, 6, 8, 10], "demo": "no win"},
+    {"code": "11102266", "market": "VN", "draw": "2026-10-11", "numbers": [2, 4, 7, 13, 19, 25], "demo": "4 numbers but past the 60-day deadline"},
+    {"code": "19123388", "market": "US", "draw": "2026-12-19", "numbers": [1, 4, 9, 15, 22, 30], "demo": "5 numbers: $20,000, 24% withheld, claim center"},
+    {"code": "19120457", "market": "US", "draw": "2026-12-19", "numbers": [2, 3, 4, 5, 9, 15], "demo": "3 numbers: $10, any retailer"},
+    {"code": "19127720", "market": "US", "draw": "2026-12-19", "numbers": [1, 2, 3, 5, 6, 7], "demo": "no win"},
+    {"code": "30051144", "market": "US", "draw": "2026-05-30", "numbers": [2, 8, 14, 21, 40, 39], "demo": "4 numbers but past the 180-day deadline"}
+  ]
+}

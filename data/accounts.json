@@ -1,0 +1,30 @@
+{
+  "note": "Synthetic borrowers for the demo. All names, numbers and lenders are made up. Vietnamese names: last_name = family + middle names, first_name = given name.",
+  "accounts": [
+    {"account_id": "ACC-1001", "first_name": "Jordan", "last_name": "Lee", "date_of_birth": "1988-03-14",
+     "phone": "+15125550101", "market": "US", "timezones": ["America/Chicago"], "creditor": "Bluebird Bank",
+     "product": "credit card", "last4": "4471", "balance_minor": 125050, "past_due_minor": 31000,
+     "days_past_due": 34, "consent_to_call": true},
+    {"account_id": "ACC-1002", "first_name": "Sam", "last_name": "Rivera", "date_of_birth": "1979-11-02",
+     "phone": "+13055550102", "market": "US", "timezones": ["America/New_York", "America/Los_Angeles"],
+     "creditor": "Bluebird Bank", "product": "personal loan", "last4": "9032", "balance_minor": 298000,
+     "past_due_minor": 42500, "days_past_due": 61, "consent_to_call": true},
+    {"account_id": "ACC-1003", "first_name": "Casey", "last_name": "Morgan", "date_of_birth": "1995-06-30",
+     "phone": "+17205550103", "market": "US", "timezones": ["America/Denver"], "creditor": "Bluebird Bank",
+     "product": "credit card", "last4": "1188", "balance_minor": 54000, "past_due_minor": 12000,
+     "days_past_due": 18, "consent_to_call": true, "cease_requested": true},
+    {"account_id": "ACC-2001", "first_name": "Dewi", "last_name": "Lestari", "date_of_birth": "1992-07-21",
+     "phone": "+62000000201", "market": "ID", "timezones": ["Asia/Jakarta"], "creditor": "Bank Kenari",
+     "product": "kartu kredit", "last4": "5520", "balance_minor": 4750000, "past_due_minor": 950000,
+     "days_past_due": 22, "consent_to_call": true},
+    {"account_id": "ACC-4001", "first_name": "Lan", "last_name": "Nguyễn Thị", "date_of_birth": "1993-09-05",
+     "phone": "+84000000401", "market": "VN", "timezones": ["Asia/Ho_Chi_Minh"],
+     "creditor": "Tài chính Sơn Ca", "product": "khoản vay tiêu dùng", "last4": "6284",
+     "balance_minor": 18500000, "past_due_minor": 2350000, "days_past_due": 27,
+     "consent_to_call": true, "address_as": "chị"},
+    {"account_id": "ACC-3001", "first_name": "Maria", "last_name": "Santos", "date_of_birth": "1986-01-09",
+     "phone": "+63000000301", "market": "PH", "timezones": ["Asia/Manila"], "creditor": "Bluebird Bank",
+     "product": "personal loan", "last4": "7713", "balance_minor": 1850000, "past_due_minor": 320000,
+     "days_past_due": 10, "consent_to_call": true}
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "note": "Fixed-date national holidays only. Islamic, Chinese and Hindu/Buddhist holidays move each year: load them from the official joint ministerial decree (SKB 3 Menteri) before any real use.",
+  "dates": ["2026-01-01", "2026-05-01", "2026-06-01", "2026-08-17", "2026-12-25",
+            "2027-01-01", "2027-05-01", "2027-06-01", "2027-08-17", "2027-12-25"]
+}

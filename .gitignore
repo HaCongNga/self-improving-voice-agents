@@ -1,0 +1,26 @@
+# environments and caches
+.venv/
+selfhost/.venv/
+__pycache__/
+.pytest_cache/
+build/
+*.egg-info/
+
+# secrets: copy the .example files instead
+.env.local
+selfhost/livekit.yaml
+
+# runtime output: call logs, recordings, pid files, account state
+logs/
+selfhost/logs/
+selfhost/calls/
+selfhost/samples/
+data/state.json
+data/contacts.jsonl
+*.wav
+
+# local only
+backups/
+selfhost/bin/
+selfhost/prices/
+selfhost/queue_vn_check.sh
