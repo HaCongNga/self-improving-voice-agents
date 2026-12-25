@@ -183,7 +183,8 @@ Full setup, the web phone, demo accounts and test tickets: [notes/running.md](no
 
 ## Licences
 
-The code in this repo is code only; it holds no model weights. The models' licences:
+The code in this repo is under the MIT licence ([LICENSE](LICENSE)). It holds no model weights;
+the models keep their own licences:
 
 - Gemma 4: Gemma terms of use.
 - Whisper: MIT.
