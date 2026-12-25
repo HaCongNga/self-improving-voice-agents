@@ -147,6 +147,10 @@ the customer and the judge.
   "Youssef", "KOVACS" became "KOVDCS", and "um, mia dot garcia" became "ummia.garcia".
 - **Not comparable to the leaderboard,** which uses a GPT-4.1 customer and ElevenLabs voices.
   Gemma 4 31B as Maya is not run yet.
+- **Next step: this is the evaluation set for self-improvement.** Maya will learn from her failed
+  τ-Voice calls, starting with spelled names and emails. A change is kept only if τ-Voice
+  improves and the rules engine and compliance tests still pass, so learning can change how
+  Maya talks, never what the rules allow ([roadmap](notes/roadmap.md)).
 - **Five harness problems were found and fixed before any number counted.** Each would have made
   one model look worse for reasons unrelated to the model. Two examples: vLLM streaming a Gemma
   tool call as plain text, and vLLM turning prompt caching off for Qwen.

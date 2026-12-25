@@ -7,8 +7,8 @@
 | Milestone | What | Status |
 |---|---|---|
 | M1 Compliant voice agent | Rules engine, identity check, plans in code, per-sentence policy screen, fully self-hosted, English and Vietnamese, outbound collections and inbound prize line | done |
-| M2 Measurement | Simulated-caller suite (cooperative, hardship, angry, disputing, wrong person, rule-bending); a scorer for outcome, compliance and caller experience; the agent's wording and options stored as versioned data; baseline numbers for the frozen agent | next |
-| M3 First learning loop | Wording and playbook edits proposed from failed simulated calls, accepted only through a gate (rules engine + a held-out must-pass compliance suite + an outcome suite) | planned |
+| M2 Measurement | τ-Voice as the outcome evaluation set, run through the live voice pipeline (harness and 20-task pilot done: [eval/tau_voice](../eval/tau_voice/README.md)); a must-pass compliance suite of simulated collections callers (cooperative, hardship, angry, disputing, wrong person, rule-bending); the agent's wording and options stored as versioned data; baseline numbers for the frozen agent | in progress |
+| M3 First learning loop | Edits to wording and playbook proposed from failed τ-Voice calls, starting with spelled names and emails. An edit is accepted only through a gate: the rules engine and a held-out must-pass compliance suite must still pass, and τ-Voice must improve | next |
 | M4 Safety of the loop | Tests that the loop does not wear safeguards away; defences for the fact that callers' words become learning data | planned |
 | M5 Speed and cost | A small dedicated model on its own GPU, many calls at once, measured cost per minute | planned |
 | M6 Second domain | Insurance or loan servicing, to show the design carries over | planned |
