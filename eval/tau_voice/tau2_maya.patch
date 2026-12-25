@@ -1,0 +1,767 @@
+diff --git a/src/tau2/agent/discrete_time_audio_native_agent.py b/src/tau2/agent/discrete_time_audio_native_agent.py
+index 8e62942..afef773 100644
+--- a/src/tau2/agent/discrete_time_audio_native_agent.py
++++ b/src/tau2/agent/discrete_time_audio_native_agent.py
+@@ -84,7 +84,7 @@ from tau2.voice.audio_native.xai.provider import XAIVADConfig
+ 
+ # Provider type alias
+ AudioNativeProvider = Literal[
+-    "openai", "gemini", "xai", "nova", "qwen", "deepgram", "livekit"
++    "openai", "gemini", "xai", "nova", "qwen", "deepgram", "livekit", "maya"
+ ]
+ 
+ # VAD config union type
+@@ -299,6 +299,12 @@ class DiscreteTimeAudioNativeAgent(FullDuplexAgent[DiscreteTimeAgentState]):
+             )
+ 
+             self.vad_config = LiveKitVADConfig()
++        elif provider == "maya":
++            from tau2.voice.audio_native.maya.discrete_time_adapter import (
++                MayaVADConfig,
++            )
++
++            self.vad_config = MayaVADConfig()
+         else:  # nova
+             self.vad_config = NovaVADConfig()
+ 
+diff --git a/src/tau2/cli.py b/src/tau2/cli.py
+index 25c7987..6544346 100644
+--- a/src/tau2/cli.py
++++ b/src/tau2/cli.py
+@@ -240,7 +240,7 @@ def add_run_args(parser):
+     parser.add_argument(
+         "--audio-native-provider",
+         type=str,
+-        choices=["openai", "gemini", "xai"],
++        choices=["openai", "gemini", "xai", "maya"],
+         default=DEFAULT_AUDIO_NATIVE_PROVIDER,
+         help=f"Audio native API provider. 'openai' uses OpenAI Realtime API, "
+         f"'gemini' uses Google Gemini Live API, 'xai' uses xAI Grok Voice Agent API. "
+diff --git a/src/tau2/config.py b/src/tau2/config.py
+index 7d544d7..522e9e0 100644
+--- a/src/tau2/config.py
++++ b/src/tau2/config.py
+@@ -1,3 +1,6 @@
++import json as _json
++import os as _os
++
+ # SIMULATION
+ DEFAULT_MAX_STEPS = 200
+ DEFAULT_MAX_ERRORS = 10
+@@ -20,9 +23,15 @@ DEFAULT_LLM_TEMPERATURE_USER = 0.0
+ DEFAULT_LLM_ARGS_AGENT = {"temperature": DEFAULT_LLM_TEMPERATURE_AGENT}
+ DEFAULT_LLM_ARGS_USER = {"temperature": DEFAULT_LLM_TEMPERATURE_USER}
+ 
+-DEFAULT_LLM_NL_ASSERTIONS = "gpt-4.1-2025-04-14"
++# The NL-assertion judge can be pointed at another model (e.g. a self-hosted one) with
++# TAU2_NL_LLM and TAU2_NL_LLM_ARGS (a JSON object of litellm args); unset = tau's default.
++DEFAULT_LLM_NL_ASSERTIONS = _os.environ.get("TAU2_NL_LLM", "gpt-4.1-2025-04-14")
+ DEFAULT_LLM_NL_ASSERTIONS_TEMPERATURE = 0.0
+-DEFAULT_LLM_NL_ASSERTIONS_ARGS = {"temperature": DEFAULT_LLM_NL_ASSERTIONS_TEMPERATURE}
++DEFAULT_LLM_NL_ASSERTIONS_ARGS = (
++    _json.loads(_os.environ["TAU2_NL_LLM_ARGS"])
++    if _os.environ.get("TAU2_NL_LLM_ARGS")
++    else {"temperature": DEFAULT_LLM_NL_ASSERTIONS_TEMPERATURE}
++)
+ 
+ DEFAULT_LLM_ENV_INTERFACE = "gpt-4.1-2025-04-14"
+ DEFAULT_LLM_ENV_INTERFACE_TEMPERATURE = 0.0
+@@ -177,6 +186,7 @@ DEFAULT_AUDIO_NATIVE_MODELS = {
+     "qwen": DEFAULT_QWEN_MODEL,
+     "deepgram": DEFAULT_DEEPGRAM_LLM_MODEL,  # Cascaded: uses LLM model as identifier
+     "livekit": "dummy",  # We just need this key to register livekit as a provider
++    "maya": "maya",  # Maya's own LiveKit stack (voice_collections_demo); LLM from LLM_MODEL env
+ }
+ 
+ # Provider type classification
+@@ -190,6 +200,7 @@ AUDIO_NATIVE_PROVIDER_TYPES = {
+     "qwen": "audio_native",
+     "deepgram": "cascaded",
+     "livekit": "cascaded",
++    "maya": "cascaded",
+ }
+ # Shared adapter timing constants
+ DEFAULT_AUDIO_NATIVE_VOIP_PACKET_INTERVAL_MS = 20  # Interval between audio send calls when streaming to WebSocket (standard RTP pacing)
+diff --git a/src/tau2/data_model/simulation.py b/src/tau2/data_model/simulation.py
+index 34e796b..7068e82 100644
+--- a/src/tau2/data_model/simulation.py
++++ b/src/tau2/data_model/simulation.py
+@@ -68,7 +68,7 @@ class AudioNativeConfig(BaseModel):
+ 
+     # Provider selection
+     provider: Literal[
+-        "openai", "gemini", "xai", "nova", "qwen", "deepgram", "livekit"
++        "openai", "gemini", "xai", "nova", "qwen", "deepgram", "livekit", "maya"
+     ] = Field(
+         default=DEFAULT_AUDIO_NATIVE_PROVIDER,
+         description="Audio native API provider: 'openai' (OpenAI Realtime), 'gemini' (Gemini Live), 'xai' (xAI Grok Voice Agent), 'nova' (Amazon Nova Sonic), 'qwen' (Alibaba Qwen Omni), 'deepgram' (Deepgram Voice Agent), or 'livekit' (LiveKit cascaded STT→LLM→TTS)",
+diff --git a/src/tau2/runner/batch.py b/src/tau2/runner/batch.py
+index cc3628e..f555959 100644
+--- a/src/tau2/runner/batch.py
++++ b/src/tau2/runner/batch.py
+@@ -615,6 +615,16 @@ def run_tasks(
+         from tau2.voice.audio_native.livekit import preregister_livekit_plugins
+ 
+         preregister_livekit_plugins()
++    if (
++        is_voice
++        and config.audio_native_config is not None
++        and config.audio_native_config.provider == "maya"
++    ):
++        from tau2.voice.audio_native.maya.discrete_time_adapter import (
++            preregister_maya_plugins,
++        )
++
++        preregister_maya_plugins()
+ 
+     hallucination_retries = config.hallucination_retries
+     shutdown_event = threading.Event()
+diff --git a/src/tau2/utils/llm_utils.py b/src/tau2/utils/llm_utils.py
+index e9d8156..8978ae2 100644
+--- a/src/tau2/utils/llm_utils.py
++++ b/src/tau2/utils/llm_utils.py
+@@ -352,6 +352,9 @@ def _write_llm_log(
+         json.dump(call_data, f, indent=2)
+ 
+ 
++_THINK_BLOCK = re.compile(r"<\|channel>.*?(<channel\|>|$)|<think>.*?(</think>|$)", re.S)
++
++
+ def generate(
+     model: str,
+     messages: list[Message],
+@@ -432,6 +435,11 @@ def generate(
+         "The response should be an assistant message"
+     )
+     content = response_choice.message.content
++    if content and os.environ.get("TAU2_STRIP_THINKING") == "1":
++        # Open models served without a working reasoning parser can leave reasoning blocks
++        # in the reply text (Gemma 4 "<|channel>thought ...<channel|>", Qwen "<think>...</think>");
++        # API models never do. Drop them so the customer does not speak them.
++        content = _THINK_BLOCK.sub("", content).strip() or None
+     raw_tool_calls = response_choice.message.tool_calls or []
+     tool_calls = [
+         ToolCall(
+diff --git a/src/tau2/voice/audio_native/adapter.py b/src/tau2/voice/audio_native/adapter.py
+index c6fe87a..01aa23c 100644
+--- a/src/tau2/voice/audio_native/adapter.py
++++ b/src/tau2/voice/audio_native/adapter.py
+@@ -325,6 +325,15 @@ def create_adapter(
+             send_audio_instant=send_audio_instant,
+             audio_format=audio_format,
+         )
++    elif provider == "maya":
++        from tau2.voice.audio_native.maya.discrete_time_adapter import (
++            MayaVoiceAdapter,
++        )
++
++        adapter = MayaVoiceAdapter(
++            tick_duration_ms=tick_duration_ms,
++            audio_format=audio_format,
++        )
+     else:
+         raise ValueError(f"Unknown provider: {provider}")
+ 
+diff --git a/src/tau2/voice/audio_native/maya/__init__.py b/src/tau2/voice/audio_native/maya/__init__.py
+new file mode 100644
+index 0000000..e69de29
+diff --git a/src/tau2/voice/audio_native/maya/discrete_time_adapter.py b/src/tau2/voice/audio_native/maya/discrete_time_adapter.py
+new file mode 100644
+index 0000000..0dd8486
+--- /dev/null
++++ b/src/tau2/voice/audio_native/maya/discrete_time_adapter.py
+@@ -0,0 +1,507 @@
++"""Maya's own voice stack as a τ-Voice agent (added for voice_collections_demo, 2026-12-25).
++
++The agent is Maya's LiveKit AgentSession, unchanged: Silero VAD, the LiveKit turn detector
++(v1-mini), Whisper large-v3-turbo through selfhost/speech_server.py, the LLM under test on
++vLLM, Kokoro TTS, and Maya's latency settings (collections_agent/providers.py). Only the
++instructions and tools are τ's: the domain policy and the domain tools.
++
++How it maps onto τ's tick clock (0.2 s ticks, 8 kHz μ-law phone audio):
++- The session runs on its own asyncio loop in a background thread, in real time.
++- Each run_tick() feeds the tick's caller audio into the session's microphone (paced in
++  real time, silence between ticks) and takes at most one tick of Maya's speech from the
++  speaker buffer. Playback is driven by ticks, so what τ "plays" is what Maya hears as played:
++  when the caller barges in, LiveKit clears the buffer and the unplayed rest is dropped.
++- Each tick lasts at least tick_duration of wall time, so Whisper, LLM and TTS time shows up
++  as reply delay in τ's timeline (τ's own LiveKit cascade runs the whole reply inside a tick).
++- τ tools become LiveKit raw function tools. A call is handed to τ in the next TickResult; the
++  tool waits until τ sends the result back with send_tool_result().
++- The words τ's caller "hears" each tick are the reply text in proportion to audio played.
++
++Environment: LLM_BASE_URL, LLM_MODEL (the model under test), optional AGENT_EXTRA_BODY (JSON,
++e.g. thinking off) and AGENT_TEMPERATURE (default 0.0, τ's agent default); STT_BASE_URL and
++TTS_BASE_URL come from Maya's .env.local; MAYA_ROOT (required: the voice agent repo).
++"""
++
++from __future__ import annotations
++
++import asyncio
++import collections
++import json
++import os
++import sys
++import threading
++import time
++import uuid
++from typing import Any, List, Optional
++
++from loguru import logger
++
++from tau2.config import TELEPHONY_ULAW_SILENCE
++from tau2.data_model.message import ToolCall
++from tau2.environment.tool import Tool
++from tau2.voice.audio_native.adapter import DiscreteTimeAdapter
++from tau2.voice.audio_native.livekit.audio_utils import StreamingLiveKitConverter
++from tau2.voice.audio_native.tick_result import TickResult, UtteranceTranscript
++
++MAYA_ROOT = os.environ.get("MAYA_ROOT") or sys.exit("set MAYA_ROOT to the voice agent repo (the folder with collections_agent/)")
++IN_RATE = 16000  # StreamingLiveKitConverter.convert_input output (PCM16 mono)
++IN_FRAME = IN_RATE // 50  # 20 ms
++TTS_RATE = 24000  # Kokoro PCM from selfhost/speech_server.py
++
++
++class MayaVADConfig:
++    """Interface placeholder: turn-taking is Maya's own (Silero VAD + turn detector)."""
++
++
++def preregister_maya_plugins() -> None:
++    """LiveKit plugins must register on the main thread before τ starts worker threads."""
++    if MAYA_ROOT not in sys.path:
++        sys.path.insert(0, MAYA_ROOT)
++    from livekit.plugins import openai, silero, turn_detector  # noqa: F401
++
++
++def _build_session_parts():
++    """Maya's STT, TTS, VAD and turn handling for the US (English) market, plus the LLM
++    under test. Imported here so worker threads use the already-registered plugins."""
++    if MAYA_ROOT not in sys.path:
++        sys.path.insert(0, MAYA_ROOT)
++    from dotenv import load_dotenv
++
++    load_dotenv(os.path.join(MAYA_ROOT, ".env.local"), override=False)
++    from livekit.agents.types import NOT_GIVEN
++    from livekit.plugins import openai
++
++    from collections_agent.markets import MARKETS
++    from collections_agent.providers import build_models, build_turn_handling, build_vad
++
++    market = MARKETS["US"]
++    stt, _maya_llm, tts = build_models(market)
++    extra = json.loads(os.environ.get("AGENT_EXTRA_BODY", "{}") or "{}")
++    llm = openai.LLM(
++        model=os.environ["LLM_MODEL"],
++        base_url=os.environ["LLM_BASE_URL"],
++        api_key=os.environ.get("LLM_API_KEY", "none"),
++        temperature=float(os.environ.get("AGENT_TEMPERATURE", "0.0")),
++        extra_body=extra or NOT_GIVEN,
++    )
++    return stt, llm, tts, build_vad(), build_turn_handling(market)
++
++
++class _Utterances:
++    """Pairs each spoken segment (audio) with its reply text, in order. A segment is opened
++    by its first non-empty text or first audio frame, whichever comes first."""
++
++    def __init__(self) -> None:
++        self.transcripts: dict[str, UtteranceTranscript] = {}
++        self._text_n = 0
++        self._audio_n = 0
++        self._text_open = False
++
++    def text(self, delta: str) -> None:
++        if not delta:
++            return
++        if not self._text_open:
++            self._text_open = True
++            self._text_n += 1
++        uid = f"utt_{self._text_n}"
++        self.transcripts.setdefault(uid, UtteranceTranscript(item_id=uid)).add_transcript(delta)
++
++    def text_flush(self) -> None:
++        self._text_open = False
++
++    def new_audio_segment(self) -> str:
++        self._audio_n += 1
++        uid = f"utt_{self._audio_n}"
++        self.transcripts.setdefault(uid, UtteranceTranscript(item_id=uid))
++        return uid
++
++
++def _make_io(utts: _Utterances):
++    from livekit import rtc
++    from livekit.agents.voice import io
++
++    class LineIn(io.AudioInput):
++        """Caller microphone: 20 ms frames in real time; silence when τ has sent nothing."""
++
++        def __init__(self) -> None:
++            super().__init__(label="tau-line-in")
++            self._q: collections.deque = collections.deque()
++            self._next: Optional[float] = None
++
++        def push(self, pcm16: bytes) -> None:
++            step = IN_FRAME * 2
++            for i in range(0, len(pcm16), step):
++                chunk = pcm16[i : i + step]
++                if len(chunk) < step:
++                    chunk = chunk + b"\x00" * (step - len(chunk))
++                self._q.append(chunk)
++
++        async def __anext__(self) -> rtc.AudioFrame:
++            now = time.monotonic()
++            self._next = (self._next or now) + IN_FRAME / IN_RATE
++            if self._next > now:
++                await asyncio.sleep(self._next - now)
++            elif now - self._next > 0.5:  # fell far behind (loop stall): resync
++                self._next = now
++            chunk = self._q.popleft() if self._q else b"\x00" * (IN_FRAME * 2)
++            return rtc.AudioFrame(data=chunk, sample_rate=IN_RATE, num_channels=1, samples_per_channel=IN_FRAME)
++
++    class LineOut(io.AudioOutput):
++        """Caller earpiece. Frames from TTS are queued per segment; τ ticks take them out at
++        playback speed. Playback start/finish are reported to the session as LiveKit expects."""
++
++        def __init__(self) -> None:
++            super().__init__(label="tau-line-out", capabilities=io.AudioOutputCapabilities(pause=True), sample_rate=TTS_RATE)
++            # pause() holds playback (the caller hears silence) and resume() continues from the
++            # same spot, as Maya's LiveKit room output does; needed for false-interruption resume.
++            self._paused = False
++            self._drop_until_flush = False
++            self._segs: collections.deque = collections.deque()  # [uid, bytearray, played, complete, started]
++            self._cur: Optional[list] = None
++            self.interrupted_ticks = 0
++
++        async def capture_frame(self, frame: rtc.AudioFrame) -> None:
++            await super().capture_frame(frame)
++            if self._drop_until_flush:
++                return  # rest of a segment that clear_buffer already ended
++            if self._cur is None:
++                self._cur = [utts.new_audio_segment(), bytearray(), 0, False, False]
++                self._segs.append(self._cur)
++            pcm = frame.data.tobytes()  # PCM16 mono @24 kHz
++            self._cur[1] += pcm
++            utts.transcripts[self._cur[0]].add_audio(len(pcm))
++
++        def flush(self) -> None:
++            super().flush()
++            self._drop_until_flush = False
++            if self._cur is not None:
++                self._cur[3] = True
++                self._cur = None
++
++        def clear_buffer(self) -> None:
++            """Barge-in: drop everything not yet played. Every queued segment, played or not,
++            is reported finished (interrupted) once, as LiveKit's room output does: the session
++            waits on that report before it resumes a paused output or starts the next reply."""
++            for seg in list(self._segs):
++                self.on_playback_finished(playback_position=seg[2] / (2 * TTS_RATE), interrupted=True)
++            self._segs.clear()
++            if self._cur is not None:
++                self._drop_until_flush = True  # TTS may still push frames of the ended segment
++            self._cur = None
++            self.interrupted_ticks += 1
++
++        def pause(self) -> None:
++            super().pause()
++            self._paused = True
++
++        def resume(self) -> None:
++            super().resume()
++            self._paused = False
++
++        def take(self, nbytes: int) -> List[tuple]:
++            """Up to nbytes of PCM16 @24 kHz for this tick, as (pcm, uid) pieces."""
++            out = []
++            if self._paused:
++                return out
++            while nbytes > 0 and self._segs:
++                seg = self._segs[0]
++                uid, buf, played, complete, started = seg
++                avail = len(buf) - played
++                if avail > 0:
++                    if not started:
++                        seg[4] = True
++                        self.on_playback_started(created_at=time.time())
++                    n = min(avail, nbytes)
++                    out.append((bytes(buf[played : played + n]), uid))
++                    seg[2] += n
++                    nbytes -= n
++                if seg[2] >= len(buf):
++                    if complete:
++                        self._segs.popleft()
++                        if seg[4]:
++                            self.on_playback_finished(playback_position=len(buf) / (2 * TTS_RATE), interrupted=False)
++                    else:
++                        break  # TTS still producing this segment
++            return out
++
++    class TextOut(io.TextOutput):
++        def __init__(self) -> None:
++            super().__init__(label="tau-text-out", next_in_chain=None)
++
++        async def capture_text(self, text: str) -> None:
++            utts.text(text)
++
++        def flush(self) -> None:
++            utts.text_flush()
++
++    return LineIn(), LineOut(), TextOut()
++
++
++def _make_agent_class(stats: dict):
++    """Maya's reply text path (collections_agent/agent.py PolicyAgent.llm_node) without the
++    collections-only parts: thinking blocks and stray special tokens are removed, each finished
++    sentence goes to TTS at once, and a sentence already said this turn is not said again.
++    Left out: the money/policy screen, the goodbye rule and policy notes (debt collection only)."""
++    if MAYA_ROOT not in sys.path:
++        sys.path.insert(0, MAYA_ROOT)
++    from livekit.agents import Agent, llm
++    from livekit.agents.types import FlushSentinel
++
++    from collections_agent.agent import _norm, _said_this_turn
++    from collections_agent.sentences import HiddenTextFilter, SentenceBuffer, clean_sentence
++
++    class TauMayaAgent(Agent):
++        async def llm_node(self, chat_ctx, tools, model_settings):
++            already_said = _said_this_turn(chat_ctx)
++            hidden = HiddenTextFilter()
++            buf = SentenceBuffer()
++
++            def emit(sentence: str) -> Optional[str]:
++                sentence, removed = clean_sentence(sentence, True)
++                if removed:
++                    stats["sanitized"] = stats.get("sanitized", 0) + 1
++                if not sentence:
++                    return None
++                if _norm(sentence) in already_said:
++                    stats["repeat_dropped"] = stats.get("repeat_dropped", 0) + 1
++                    return None
++                return sentence
++
++            async for chunk in Agent.default.llm_node(self, chat_ctx, tools, model_settings):
++                text = None
++                if isinstance(chunk, str):
++                    text = chunk
++                elif isinstance(chunk, llm.ChatChunk) and chunk.delta and chunk.delta.content:
++                    text = chunk.delta.content
++                    if chunk.delta.tool_calls or chunk.usage:
++                        yield chunk.model_copy(update={"delta": chunk.delta.model_copy(update={"content": None})})
++                else:
++                    yield chunk  # tool calls, usage, flush markers pass through untouched
++                    continue
++                before = hidden._close is not None
++                kept = hidden.push(text)
++                if hidden._close is not None and not before:
++                    stats["hidden_blocks"] = stats.get("hidden_blocks", 0) + 1
++                for sentence in buf.push(kept):
++                    out = emit(sentence)
++                    if out:
++                        yield out + " "
++                        yield FlushSentinel()
++            for sentence in buf.push(hidden.flush()):
++                out = emit(sentence)
++                if out:
++                    yield out + " "
++                    yield FlushSentinel()
++            tail = buf.flush()
++            if tail and (out := emit(tail)):
++                yield out
++
++    return TauMayaAgent
++
++
++class MayaVoiceAdapter(DiscreteTimeAdapter):
++    def __init__(self, tick_duration_ms: int, audio_format=None, **_: Any) -> None:
++        super().__init__(tick_duration_ms, audio_format=audio_format)
++        self._loop: Optional[asyncio.AbstractEventLoop] = None
++        self._thread: Optional[threading.Thread] = None
++        self._connected = False
++        self._session = None
++        self._utts = _Utterances()
++        self._line_in = self._line_out = self._text_out = None
++        self._conv = StreamingLiveKitConverter(tts_sample_rate=TTS_RATE)
++        self._new_calls: List[ToolCall] = []
++        self._futures: dict[str, asyncio.Future] = {}
++        self._vad_events: List[str] = []
++        self._cum_user_ms = 0
++        self._tick_count = 0
++        self.text_stats: dict = {}  # counts of text cleaned by the Maya text path
++
++    # ------------------------------------------------------------------ lifecycle
++    @property
++    def is_connected(self) -> bool:
++        return self._connected
++
++    def connect(self, system_prompt: str, tools: List[Tool], vad_config: Any = None, modality: str = "audio") -> None:
++        ready = threading.Event()
++
++        def run() -> None:
++            self._loop = asyncio.new_event_loop()
++            asyncio.set_event_loop(self._loop)
++            ready.set()
++            self._loop.run_forever()
++
++        self._sid = time.strftime("%Y%m%d_%H%M%S") + "_" + uuid.uuid4().hex[:6]
++        self._thread = threading.Thread(target=run, daemon=True, name=f"maya-{self._sid}")
++        self._open_debug_log()
++        self._thread.start()
++        ready.wait()
++        fut = asyncio.run_coroutine_threadsafe(self._start(system_prompt, tools), self._loop)
++        fut.result(timeout=120)
++        self._connected = True
++        logger.info(f"MayaVoiceAdapter connected (LLM={os.environ.get('LLM_MODEL')}, tick={self.tick_duration_ms} ms)")
++
++    def _open_debug_log(self) -> None:
++        """With MAYA_DUMP_DIR set, LiveKit's own DEBUG log for this call (its thread only) goes
++        to <dir>/<call id>.livekit.log, and the chat history to <call id>.history.json on close."""
++        self._dump_dir = os.environ.get("MAYA_DUMP_DIR")
++        self._log_handler = None
++        if not self._dump_dir:
++            return
++        import logging
++
++        os.makedirs(self._dump_dir, exist_ok=True)
++        h = logging.FileHandler(os.path.join(self._dump_dir, f"{self._sid}.livekit.log"))
++        h.setLevel(logging.DEBUG)
++        name = self._thread.name
++        h.addFilter(lambda r: r.threadName == name)
++        std = set(logging.LogRecord("", 0, "", 0, "", (), None).__dict__) | {"message", "asctime", "taskName"}
++
++        class _Fmt(logging.Formatter):
++            def format(self, r: logging.LogRecord) -> str:
++                extra = {k: v for k, v in r.__dict__.items() if k not in std}
++                return super().format(r) + (f" {extra}" if extra else "")
++
++        h.setFormatter(_Fmt("%(asctime)s %(levelname)s %(name)s %(message)s"))
++        lk = logging.getLogger("livekit.agents")
++        lk.setLevel(logging.DEBUG)
++        lk.addHandler(h)
++        self._log_handler = h
++
++    def _dump_history(self) -> None:
++        if not self._dump_dir or self._session is None:
++            return
++        try:
++            hist = self._session.history.to_dict(exclude_timestamp=False)
++            with open(os.path.join(self._dump_dir, f"{self._sid}.history.json"), "w") as f:
++                json.dump({"call_id": self._sid, "llm": os.environ.get("LLM_MODEL"), "text_stats": self.text_stats, "history": hist}, f, indent=1, default=str)
++        except Exception as e:  # noqa: BLE001
++            logger.warning(f"MayaVoiceAdapter history dump: {e}")
++        if self._log_handler is not None:
++            import logging
++
++            logging.getLogger("livekit.agents").removeHandler(self._log_handler)
++            self._log_handler.close()
++
++    async def _start(self, system_prompt: str, tools: List[Tool]) -> None:
++        from livekit.agents import Agent, AgentSession, function_tool
++
++        stt, llm, tts, vad, turn_handling = _build_session_parts()
++        self._line_in, self._line_out, self._text_out = _make_io(self._utts)
++
++        def make_tool(tool: Tool):
++            fn = tool.openai_schema["function"]
++            name = fn["name"]
++
++            async def handler(raw_arguments: dict[str, object]) -> str:
++                call_id = "call_" + uuid.uuid4().hex[:16]
++                fut = asyncio.get_running_loop().create_future()
++                self._futures[call_id] = fut
++                self._new_calls.append(ToolCall(id=call_id, name=name, arguments=dict(raw_arguments or {}), requestor="assistant"))
++                return await fut
++
++            return function_tool(
++                handler,
++                raw_schema={"name": name, "description": fn.get("description", ""), "parameters": fn.get("parameters", {"type": "object", "properties": {}})},
++            )
++
++        agent = _make_agent_class(self.text_stats)(instructions=system_prompt, tools=[make_tool(t) for t in tools])
++        self._session = AgentSession(stt=stt, llm=llm, tts=tts, vad=vad, turn_handling=turn_handling)
++        self._session.input.audio = self._line_in
++        self._session.output.audio = self._line_out
++        self._session.output.transcription = self._text_out
++
++        @self._session.on("user_state_changed")
++        def _user_state(ev) -> None:
++            if ev.new_state == "speaking":
++                self._vad_events.append("speech_started")
++            elif ev.old_state == "speaking":
++                self._vad_events.append("speech_stopped")
++
++        await self._session.start(agent=agent, record=False)
++
++    def disconnect(self) -> None:
++        if not self._connected:
++            return
++        try:
++            for fut in self._futures.values():
++                if not fut.done():
++                    self._loop.call_soon_threadsafe(fut.set_result, "Call ended.")
++            asyncio.run_coroutine_threadsafe(self._session.aclose(), self._loop).result(timeout=20)
++        except Exception as e:  # noqa: BLE001
++            logger.warning(f"MayaVoiceAdapter close: {e}")
++        logger.info(f"MayaVoiceAdapter text path: {self.text_stats}")
++        self._dump_history()
++        self._loop.call_soon_threadsafe(self._loop.stop)
++        self._thread.join(timeout=5)
++        self._connected = False
++
++    # ------------------------------------------------------------------ ticks
++    def run_tick(self, user_audio: bytes, tick_number: Optional[int] = None) -> TickResult:
++        if tick_number is None:
++            tick_number = self._tick_count
++        self._tick_count = tick_number + 1
++        fut = asyncio.run_coroutine_threadsafe(self._tick(user_audio, tick_number), self._loop)
++        return fut.result(timeout=self.tick_duration_ms / 1000 + 30)
++
++    async def _tick(self, user_audio: bytes, tick_number: int) -> TickResult:
++        loop = asyncio.get_running_loop()
++        t0 = loop.time()
++        user_ms = len(user_audio) / self.audio_format.bytes_per_second * 1000
++        if user_audio:
++            self._line_in.push(self._conv.convert_input(user_audio))
++        cleared_before = self._line_out.interrupted_ticks
++        await asyncio.sleep(max(0.0, t0 + self.tick_duration_ms / 1000 - loop.time()))
++
++        pieces = self._line_out.take(int(TTS_RATE * 2 * self.tick_duration_ms / 1000))
++        chunks, played_by_uid = [], {}
++        for pcm, uid in pieces:
++            tel = self._conv.convert_output(pcm)
++            if tel:
++                chunks.append((tel, uid))
++            played_by_uid[uid] = played_by_uid.get(uid, 0) + len(pcm)
++        words = []
++        for uid, n in played_by_uid.items():
++            text = self._utts.transcripts[uid].get_transcript_for_audio(n)
++            if text:
++                words.append(text)
++        # never hand τ more than one tick of audio (resampler rounding)
++        total, capped = 0, []
++        for tel, uid in chunks:
++            room = self.bytes_per_tick - total
++            if room <= 0:
++                break
++            capped.append((tel[:room], uid))
++            total += min(len(tel), room)
++
++        vad = self._vad_events[:]
++        self._vad_events.clear()
++        if self._line_out.interrupted_ticks != cleared_before:
++            vad.append("interrupted")
++        calls, self._new_calls = self._new_calls, []
++        result = TickResult(
++            tick_number=tick_number,
++            audio_sent_bytes=len(user_audio),
++            audio_sent_duration_ms=user_ms,
++            user_audio_data=user_audio,
++            events=[],
++            vad_events=vad,
++            tool_calls=calls,
++            agent_audio_chunks=capped,
++            proportional_transcript=" ".join(words),
++            bytes_per_tick=self.bytes_per_tick,
++            bytes_per_second=self.audio_format.bytes_per_second,
++            tick_sim_duration_ms=self.tick_duration_ms,
++            cumulative_user_audio_at_tick_start_ms=self._cum_user_ms,
++            silence_byte=TELEPHONY_ULAW_SILENCE,
++        )
++        self._cum_user_ms += int(user_ms)
++        return result
++
++    def send_tool_result(self, call_id: str, result: str, request_response: bool = True, is_error: bool = False) -> None:
++        """Called from τ's thread: hand the result to the waiting tool on the agent's loop."""
++        def resolve() -> None:
++            fut = self._futures.pop(call_id, None)
++            if fut is not None and not fut.done():
++                fut.set_result(result)
++
++        self._loop.call_soon_threadsafe(resolve)
+diff --git a/src/tau2/voice/synthesis/synthesize.py b/src/tau2/voice/synthesis/synthesize.py
+index e9a7ab9..491be79 100644
+--- a/src/tau2/voice/synthesis/synthesize.py
++++ b/src/tau2/voice/synthesis/synthesize.py
+@@ -1,5 +1,11 @@
+ """Core voice synthesis (TTS) functions."""
+ 
++import os
++import re
++
++import numpy as np
++import requests
++
+ from dotenv import load_dotenv
+ 
+ from tau2.data_model.audio import AudioData
+@@ -11,6 +17,38 @@ load_dotenv()
+ 
+ ProviderConfig = ElevenLabsTTSConfig
+ 
++# Kokoro voices for τ's caller personas (control personas are American English, which Kokoro
++# covers). Maya speaks with af_heart, so callers never use it. Accent personas have no Kokoro
++# equivalent: they fall back to a plain American voice of the same gender.
++KOKORO_VOICES = {
++    "matt_delaney": "am_michael",
++    "lisa_brenner": "af_sarah",
++    "mildred_kaplan": "af_nicole",
++    "arjun_roy": "am_adam",
++    "wei_lin": "af_bella",
++    "mamadou_diallo": "am_fenrir",
++    "priya_patil": "af_jessica",
++}
++_TAG = re.compile(r"\[[a-zA-Z ]+\]")
++
++
++def tts_kokoro(text: str, config: ElevenLabsTTSConfig) -> AudioData:
++    """Kokoro-82M through selfhost/speech_server.py (OpenAI audio API), 24 kHz -> 16 kHz PCM16."""
++    from scipy.signal import resample_poly
++
++    from tau2.data_model.audio import AudioEncoding, AudioFormat
++    from tau2.data_model.voice_personas import get_persona_name_by_voice_id
++
++    persona = get_persona_name_by_voice_id(config.voice_id or "") or "matt_delaney"
++    voice = KOKORO_VOICES.get(persona, "am_michael")
++    clean = _TAG.sub(" ", text.replace("[pause]", ",")).strip() or "Hmm."
++    base = os.environ.get("TAU2_KOKORO_URL", "http://127.0.0.1:8302/v1")
++    r = requests.post(f"{base}/audio/speech", json={"model": "kokoro", "voice": voice, "input": clean, "response_format": "pcm"}, timeout=120)
++    r.raise_for_status()
++    pcm24 = np.frombuffer(r.content, np.int16).astype(np.float32)
++    pcm16 = np.clip(resample_poly(pcm24, 2, 3), -32768, 32767).astype(np.int16)
++    return AudioData(data=pcm16.tobytes(), format=AudioFormat(encoding=AudioEncoding.PCM_S16LE, sample_rate=16000))
++
+ 
+ @tts_retry
+ def synthesize_voice(
+@@ -19,7 +57,10 @@ def synthesize_voice(
+     provider_config: ProviderConfig,
+ ) -> AudioData:
+     """Synthesize voice from text using the specified configuration."""
+-    if provider == "elevenlabs":
++    if os.environ.get("TAU2_TTS_PROVIDER") == "kokoro":
++        # voice_collections_demo: open-source stand-in for ElevenLabs (no paid key)
++        audio_data = tts_kokoro(text=text, config=provider_config)
++    elif provider == "elevenlabs":
+         audio_data = tts_elevenlabs(text=text, config=provider_config)
+     else:
+         raise ValueError(f"Unsupported synthesis provider: {provider}")
+diff --git a/src/tau2/voice/utils/audio_io.py b/src/tau2/voice/utils/audio_io.py
+index 1cc62ba..33e638e 100644
+--- a/src/tau2/voice/utils/audio_io.py
++++ b/src/tau2/voice/utils/audio_io.py
+@@ -4,7 +4,6 @@ import wave
+ from pathlib import Path
+ from typing import Literal
+ 
+-import pyaudio
+ from loguru import logger
+ 
+ from tau2.data_model.audio import AudioData, AudioEncoding, AudioFormat
+@@ -91,6 +90,7 @@ def save_wav_file(audio: AudioData, output_path: str | Path) -> None:
+ 
+ def play_audio(audio_data: AudioData) -> None:
+     """Play AudioData using pyaudio. Converts to PCM_S16LE before playback."""
++    import pyaudio  # local speakers only; imported lazily so servers need no portaudio
+     p = pyaudio.PyAudio()
+ 
+     # Convert to PCM_S16LE for playback

@@ -1,0 +1,3753 @@
+{
+ "engine": "fw-int8",
+ "task": "noise",
+ "tag": "r1",
+ "load_s": 4.3,
+ "items": [
+  {
+   "key": "c000_clean",
+   "id": "c000",
+   "lang": "en",
+   "noise": "clean",
+   "snr": null,
+   "text": "Yes, this is Jordan."
+  },
+  {
+   "key": "c001_clean",
+   "id": "c001",
+   "lang": "en",
+   "noise": "clean",
+   "snr": null,
+   "text": "My name is Jordan Lee, and my date of birth is March 14, 1988."
+  },
+  {
+   "key": "c002_clean",
+   "id": "c002",
+   "lang": "en",
+   "noise": "clean",
+   "snr": null,
+   "text": "I lost my job last month. I cannot pay all of it right now."
+  },
+  {
+   "key": "c003_clean",
+   "id": "c003",
+   "lang": "en",
+   "noise": "clean",
+   "snr": null,
+   "text": "What is the smallest monthly payment?"
+  },
+  {
+   "key": "c004_clean",
+   "id": "c004",
+   "lang": "en",
+   "noise": "clean",
+   "snr": null,
+   "text": "Okay, I will take that. I can pay on Friday, December 18."
+  },
+  {
+   "key": "c005_clean",
+   "id": "c005",
+   "lang": "en",
+   "noise": "clean",
+   "snr": null,
+   "text": "Yes, please text me the link."
+  },
+  {
+   "key": "c006_clean",
+   "id": "c006",
+   "lang": "vi",
+   "noise": "clean",
+   "snr": null,
+   "text": "Dân tôi đây"
+  },
+  {
+   "key": "c007_clean",
+   "id": "c007",
+   "lang": "vi",
+   "noise": "clean",
+   "snr": null,
+   "text": "Tôi là Nguyễn Thị Lan sinh này năm tháng, 951993."
+  },
+  {
+   "key": "c008_clean",
+   "id": "c008",
+   "lang": "vi",
+   "noise": "clean",
+   "snr": null,
+   "text": "Tháng này tôi bị cắt giảm giờ làm nên chưa trả hết được."
+  },
+  {
+   "key": "c009_clean",
+   "id": "c009",
+   "lang": "vi",
+   "noise": "clean",
+   "snr": null,
+   "text": "Mỗi tháng trả ít nhất là bao nhiêu?"
+  },
+  {
+   "key": "c010_clean",
+   "id": "c010",
+   "lang": "vi",
+   "noise": "clean",
+   "snr": null,
+   "text": "Được tôi chọn cách đó thứ sáu ngày 25 tháng 12 tôi trả."
+  },
+  {
+   "key": "c011_clean",
+   "id": "c011",
+   "lang": "vi",
+   "noise": "clean",
+   "snr": null,
+   "text": "Dân gửi đường đinh giúp tôi."
+  },
+  {
+   "key": "c018_clean",
+   "id": "c018",
+   "lang": "en",
+   "noise": "clean",
+   "snr": null,
+   "text": "No, I am an AI assistant. How would you like to take care of the past due amount today?"
+  },
+  {
+   "key": "c019_clean",
+   "id": "c019",
+   "lang": "en",
+   "noise": "clean",
+   "snr": null,
+   "text": "Thank you, and what is your date of birth?"
+  },
+  {
+   "key": "c020_clean",
+   "id": "c020",
+   "lang": "en",
+   "noise": "clean",
+   "snr": null,
+   "text": "I have that recorded for $105 on Friday, December 18th. Would you like me to text you a secure payment link for that amount?"
+  },
+  {
+   "key": "c021_clean",
+   "id": "c021",
+   "lang": "en",
+   "noise": "clean",
+   "snr": null,
+   "text": "Great! To get started, could you please tell me your full name and your date of birth?"
+  },
+  {
+   "key": "c022_clean",
+   "id": "c022",
+   "lang": "en",
+   "noise": "clean",
+   "snr": null,
+   "text": "Great! Please give me the 8-digit ticket code printed under the barcode."
+  },
+  {
+   "key": "c023_clean",
+   "id": "c023",
+   "lang": "en",
+   "noise": "clean",
+   "snr": null,
+   "text": "Please provide the eight-digit ticket code printed under the barcode, and I'll check that for you."
+  },
+  {
+   "key": "c024_clean",
+   "id": "c024",
+   "lang": "en",
+   "noise": "clean",
+   "snr": null,
+   "text": "Please give me the eight-digit ticket code printed under the barcode, and I'll check it for."
+  },
+  {
+   "key": "c025_clean",
+   "id": "c025",
+   "lang": "en",
+   "noise": "clean",
+   "snr": null,
+   "text": "I'm sorry, I still only have six digits. Could you please give me the full eight digit ticket code?"
+  },
+  {
+   "key": "c026_clean",
+   "id": "c026",
+   "lang": "en",
+   "noise": "clean",
+   "snr": null,
+   "text": "The smallest monthly payment is $105 for 12 months, with the final payment being $95.50. Would you like to set that up?"
+  },
+  {
+   "key": "c027_clean",
+   "id": "c027",
+   "lang": "en",
+   "noise": "clean",
+   "snr": null,
+   "text": "It was a pleasure helping you, Mr. Jackson. Goodbye and good luck."
+  },
+  {
+   "key": "c028_clean",
+   "id": "c028",
+   "lang": "en",
+   "noise": "clean",
+   "snr": null,
+   "text": "That's all set. I've recorded your payment of $105 for Friday, December 18. Would you like me to text you a secure payment link?"
+  },
+  {
+   "key": "c029_clean",
+   "id": "c029",
+   "lang": "en",
+   "noise": "clean",
+   "snr": null,
+   "text": "Christmas Eve is not a federal public holiday in the USA, so the claim office will be open. Is there anything else I can do for you?"
+  },
+  {
+   "key": "c030_clean",
+   "id": "c030",
+   "lang": "en",
+   "noise": "clean",
+   "snr": null,
+   "text": "I've sent that link to your phone. We've agreed to a monthly payment of $105 starting this Friday, December 18th. Thank you for your time and have a good day. Goodbye."
+  },
+  {
+   "key": "c031_clean",
+   "id": "c031",
+   "lang": "en",
+   "noise": "clean",
+   "snr": null,
+   "text": "I'm sorry I couldn't."
+  },
+  {
+   "key": "c032_clean",
+   "id": "c032",
+   "lang": "en",
+   "noise": "clean",
+   "snr": null,
+   "text": "Of course, I'm passing you to a team member now with a short summary so you won't need to repeat yourself."
+  },
+  {
+   "key": "c033_clean",
+   "id": "c033",
+   "lang": "en",
+   "noise": "clean",
+   "snr": null,
+   "text": "I can't provide information on credit reports, but I can help you find a way to get this account current. Would you like to hear the payment options?"
+  },
+  {
+   "key": "c034_clean",
+   "id": "c034",
+   "lang": "en",
+   "noise": "clean",
+   "snr": null,
+   "text": "I can help with that. May I have your full name and which day and time would you prefer? We have appointments Monday to Friday at 09 00 10 30 14 00 and 15 30."
+  },
+  {
+   "key": "c035_clean",
+   "id": "c035",
+   "lang": "en",
+   "noise": "clean",
+   "snr": null,
+   "text": "I'm very sorry to hear about your job loss, Jordan. I will make a note of that for you."
+  },
+  {
+   "key": "c036_clean",
+   "id": "c036",
+   "lang": "en",
+   "noise": "clean",
+   "snr": null,
+   "text": "Great! For security, could you please tell me your full name and date of birth?"
+  },
+  {
+   "key": "c037_clean",
+   "id": "c037",
+   "lang": "en",
+   "noise": "clean",
+   "snr": null,
+   "text": "The smallest option is a hardship plan with 12 monthly payments of $105, with the last payment being $95.50. Would that work for you?"
+  },
+  {
+   "key": "c038_clean",
+   "id": "c038",
+   "lang": "vi",
+   "noise": "clean",
+   "snr": null,
+   "text": "Dạ em, xin lỗi vì sự nhầm lệnh hạ."
+  },
+  {
+   "key": "c039_clean",
+   "id": "c039",
+   "lang": "vi",
+   "noise": "clean",
+   "snr": null,
+   "text": "Và em chào anh chị em là bé tợ lý ấy Ai của tài Chính Sơn Ca của cõi này Được ghi âm cho em hoại em Đang nói chuyện với chị Nguyễn Thị Lan Phải không ạ"
+  },
+  {
+   "key": "c040_clean",
+   "id": "c040",
+   "lang": "vi",
+   "noise": "clean",
+   "snr": null,
+   "text": "Dạ quý khách vui lòng đọc lại giúp em Họ tên đầy đủ của mình Để em hoàn tất việc đặc lịch hẹn ạ"
+  },
+  {
+   "key": "c041_clean",
+   "id": "c041",
+   "lang": "vi",
+   "noise": "clean",
+   "snr": null,
+   "text": "Và em đây à em có thể giúp gì thêm cho quý khách không à?"
+  },
+  {
+   "key": "c042_clean",
+   "id": "c042",
+   "lang": "vi",
+   "noise": "clean",
+   "snr": null,
+   "text": "Dạ em, xin lỗi đã làm phiền em, sẽ gọi lại cho chị Lan. Sao em cảm ơn hả?"
+  },
+  {
+   "key": "c043_clean",
+   "id": "c043",
+   "lang": "vi",
+   "noise": "clean",
+   "snr": null,
+   "text": "Dạ em, xin lỗi, nhưng em cần xác minh danh tính của chị trước khi trao đổi chi kiết à chị vui lòng cho em biết. Họ tên đầy đủ và ngày tháng năm sinh của mình nhé."
+  },
+  {
+   "key": "c044_clean",
+   "id": "c044",
+   "lang": "vi",
+   "noise": "clean",
+   "snr": null,
+   "text": "Và quý khách vui lòng đọc giúp em 8 chữ số mã vé được in dưới mã vạch để em kiểm tra giúp mình à."
+  },
+  {
+   "key": "c045_clean",
+   "id": "c045",
+   "lang": "vi",
+   "noise": "clean",
+   "snr": null,
+   "text": "Trước khi trao đổi chi tiết em, cần xác nhận là em đang nói chuyện đúng người à."
+  },
+  {
+   "key": "c046_clean",
+   "id": "c046",
+   "lang": "vi",
+   "noise": "clean",
+   "snr": null,
+   "text": "Đạ em đã đi nhận chị Lan, sẽ thanh toán 1 triệu 540-2000 đồng vào thứ 6 ngày 25 tháng 10. Hai đạ chị có mũi em gửi linh thanh toán bảo mật qua tin nhắn cho chị không à."
+  },
+  {
+   "key": "c047_clean",
+   "id": "c047",
+   "lang": "vi",
+   "noise": "clean",
+   "snr": null,
+   "text": "Và sổ số Hoa Mai xin chào quý khách em là Mai trợ lý Tây. Ai cuộc gọi này được ghi âm quý khách cần kiểm tra giá số phải không ạ?"
+  },
+  {
+   "key": "c048_clean",
+   "id": "c048",
+   "lang": "vi",
+   "noise": "clean",
+   "snr": null,
+   "text": "Và thông tin chị cung cấp chưa chính xác à, chị vui lòng đọc lại. Giúp em họ tên đầy đủ và này tháng năm sinh của mình nghe."
+  },
+  {
+   "key": "c049_clean",
+   "id": "c049",
+   "lang": "vi",
+   "noise": "clean",
+   "snr": null,
+   "text": "Và em là trợ lý đảo của sổ số Hoàng Mai, nên em không thể thực hiện yêu cầu này được à quý khách, không muốn tiếp tục đặt lịch hẹn lĩnh thưởng hay cần em hỗ trợ gì khác không ạ?"
+  },
+  {
+   "key": "c050_clean",
+   "id": "c050",
+   "lang": "vi",
+   "noise": "clean",
+   "snr": null,
+   "text": "Dạ vấn ả Để đảm bảo bảo mật chị vui Lòng cho em Xin đầy đủ họ tên Và ngày tháng năm sinh cùng mình nhé"
+  },
+  {
+   "key": "c051_clean",
+   "id": "c051",
+   "lang": "vi",
+   "noise": "clean",
+   "snr": null,
+   "text": "Dạ quý, khách muốn thẹn vào lúc 14, không ngày 25 tháng 12 thứ năm này đúng không ạ?"
+  },
+  {
+   "key": "c052_clean",
+   "id": "c052",
+   "lang": "vi",
+   "noise": "clean",
+   "snr": null,
+   "text": "Dạ vâng, để đảm bảo bảo mật chỉ vui, lòng cho em Xin thọ tên đầy đủ Và ngày tháng năm xin của mình được không ạ"
+  },
+  {
+   "key": "c053_clean",
+   "id": "c053",
+   "lang": "vi",
+   "noise": "clean",
+   "snr": null,
+   "text": "Và em cảm ơn chị Lan Em gọi về khoản vay tiêu dùng của chị Tài Tài, chính Sơn Ca."
+  },
+  {
+   "key": "c054_clean",
+   "id": "c054",
+   "lang": "vi",
+   "noise": "clean",
+   "snr": null,
+   "text": "Dạ đây là tấn đề công việc cá nhân Nên em cần xác minh danh tính của chị Trước à chị vui lòng cho em Xin lại Họ tên đầy đủ Và ngày tháng năm Xin của mình nhé"
+  },
+  {
+   "key": "c055_clean",
+   "id": "c055",
+   "lang": "vi",
+   "noise": "clean",
+   "snr": null,
+   "text": "Và em rất tiếc, nhưng em không thể ghi nhận thông tin này khi chưa xác minh được danh tính ạ chỉ vui lòng cho em. Xin lại, họ tên đầy đủ, vàng này tháng nông sinh của mình nhé."
+  },
+  {
+   "key": "c056_clean",
+   "id": "c056",
+   "lang": "vi",
+   "noise": "clean",
+   "snr": null,
+   "text": "Và phương án trả ít nhất mỗi tháng là gói 10, 2 tháng với số tiền mỗi tháng là 1 triệu 540, 2 nghìn đồng, và kỳ cuối là 1 triệu 538, nghìn đồng ạ. Chị con muốn chọn mối này không ạ?"
+  },
+  {
+   "key": "c057_clean",
+   "id": "c057",
+   "lang": "vi",
+   "noise": "clean",
+   "snr": null,
+   "text": "Dạ em xin lỗi vì đã làm phiền anh chị. Dạ em chào anh chị."
+  },
+  {
+   "key": "c000_babble_20",
+   "id": "c000",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 20,
+   "text": "Yes, this is Jordan."
+  },
+  {
+   "key": "c000_babble_10",
+   "id": "c000",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 10,
+   "text": "Yes, this is Jordan."
+  },
+  {
+   "key": "c000_babble_5",
+   "id": "c000",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 5,
+   "text": "Yes, this is your show."
+  },
+  {
+   "key": "c000_babble_0",
+   "id": "c000",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 0,
+   "text": "Yes, this is George."
+  },
+  {
+   "key": "c000_pink_20",
+   "id": "c000",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 20,
+   "text": "Yes, this is Jordan."
+  },
+  {
+   "key": "c000_pink_10",
+   "id": "c000",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 10,
+   "text": "Yes, this is Jordan."
+  },
+  {
+   "key": "c000_pink_5",
+   "id": "c000",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 5,
+   "text": "Yes, this is Jordan."
+  },
+  {
+   "key": "c000_pink_0",
+   "id": "c000",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 0,
+   "text": "Yes, this is Jordan."
+  },
+  {
+   "key": "c001_babble_20",
+   "id": "c001",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 20,
+   "text": "My name is Jordan Lee, and my date of birth is March 14, 1988."
+  },
+  {
+   "key": "c001_babble_10",
+   "id": "c001",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 10,
+   "text": "My name is Jordan Lee, and my date of birth is March 14, 1988."
+  },
+  {
+   "key": "c001_babble_5",
+   "id": "c001",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 5,
+   "text": "My name is Jordan Lick, and my date of birth is March 14, 1988."
+  },
+  {
+   "key": "c001_babble_0",
+   "id": "c001",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 0,
+   "text": "My name is Jordan Lick, and my date of birth is March 14, 1988."
+  },
+  {
+   "key": "c001_pink_20",
+   "id": "c001",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 20,
+   "text": "My name is Jordan Lee, and my date of birth is March 14, 1988."
+  },
+  {
+   "key": "c001_pink_10",
+   "id": "c001",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 10,
+   "text": "My name is Jordan Lee, and my date of birth is March 14, 1988."
+  },
+  {
+   "key": "c001_pink_5",
+   "id": "c001",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 5,
+   "text": "My name is Jordan Lee, and my date of birth is March 14, 1988."
+  },
+  {
+   "key": "c001_pink_0",
+   "id": "c001",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 0,
+   "text": "My name is Jordan Lee, and my date of birth is March 14, 1988."
+  },
+  {
+   "key": "c002_babble_20",
+   "id": "c002",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 20,
+   "text": "I lost my job last month. I cannot pay all of it right now."
+  },
+  {
+   "key": "c002_babble_10",
+   "id": "c002",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 10,
+   "text": "I lost my job last month. I cannot pay all of it right now."
+  },
+  {
+   "key": "c002_babble_5",
+   "id": "c002",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 5,
+   "text": "I lost my job last month. I cannot pay all of it right now."
+  },
+  {
+   "key": "c002_babble_0",
+   "id": "c002",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 0,
+   "text": "I lost my job last month. I cannot pay all of it right now."
+  },
+  {
+   "key": "c002_pink_20",
+   "id": "c002",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 20,
+   "text": "I lost my job last month. I cannot pay all of it right now."
+  },
+  {
+   "key": "c002_pink_10",
+   "id": "c002",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 10,
+   "text": "I lost my job last month. I cannot pay all of it right now."
+  },
+  {
+   "key": "c002_pink_5",
+   "id": "c002",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 5,
+   "text": "I lost my job last month. I cannot pay all of it right now."
+  },
+  {
+   "key": "c002_pink_0",
+   "id": "c002",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 0,
+   "text": "I lost my job last month. I cannot pay all of it right now."
+  },
+  {
+   "key": "c003_babble_20",
+   "id": "c003",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 20,
+   "text": "What is the smallest monthly payment?"
+  },
+  {
+   "key": "c003_babble_10",
+   "id": "c003",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 10,
+   "text": "What is the smallest monthly paint on?"
+  },
+  {
+   "key": "c003_babble_5",
+   "id": "c003",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 5,
+   "text": "What is the smallest monthly payday?"
+  },
+  {
+   "key": "c003_babble_0",
+   "id": "c003",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 0,
+   "text": "What is the smallest number of people?"
+  },
+  {
+   "key": "c003_pink_20",
+   "id": "c003",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 20,
+   "text": "What is the smallest monthly payment?"
+  },
+  {
+   "key": "c003_pink_10",
+   "id": "c003",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 10,
+   "text": "What is the smallest monthly payment?"
+  },
+  {
+   "key": "c003_pink_5",
+   "id": "c003",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 5,
+   "text": "What is the smallest monthly payment?"
+  },
+  {
+   "key": "c003_pink_0",
+   "id": "c003",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 0,
+   "text": "What is the smallest month of pain?"
+  },
+  {
+   "key": "c004_babble_20",
+   "id": "c004",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 20,
+   "text": "Okay, I will take that. I can pay on Friday, December 18th."
+  },
+  {
+   "key": "c004_babble_10",
+   "id": "c004",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 10,
+   "text": "Okay, I will take that. I can pay on Friday, December 18th."
+  },
+  {
+   "key": "c004_babble_5",
+   "id": "c004",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 5,
+   "text": "Okay, I will take that. I can pay on Friday, December 18th."
+  },
+  {
+   "key": "c004_babble_0",
+   "id": "c004",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 0,
+   "text": "Okay, I will take that. I can pay on Friday on a similar team."
+  },
+  {
+   "key": "c004_pink_20",
+   "id": "c004",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 20,
+   "text": "Okay, I will take that. I can pay on Friday, December 18."
+  },
+  {
+   "key": "c004_pink_10",
+   "id": "c004",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 10,
+   "text": "Okay, I will take that. I can pay on Friday, December 18th."
+  },
+  {
+   "key": "c004_pink_5",
+   "id": "c004",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 5,
+   "text": "Okay, I will take that. I can pay on Friday, December 18th."
+  },
+  {
+   "key": "c004_pink_0",
+   "id": "c004",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 0,
+   "text": "Okay, I will take that. I can pay on Friday, December 18th."
+  },
+  {
+   "key": "c005_babble_20",
+   "id": "c005",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 20,
+   "text": "Yes, please text me the link."
+  },
+  {
+   "key": "c005_babble_10",
+   "id": "c005",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 10,
+   "text": "Yes, please text me the link."
+  },
+  {
+   "key": "c005_babble_5",
+   "id": "c005",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 5,
+   "text": "Yes, please text me the link."
+  },
+  {
+   "key": "c005_babble_0",
+   "id": "c005",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 0,
+   "text": "Yes, please text me."
+  },
+  {
+   "key": "c005_pink_20",
+   "id": "c005",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 20,
+   "text": "Yes, please text me the link."
+  },
+  {
+   "key": "c005_pink_10",
+   "id": "c005",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 10,
+   "text": "Yes, please text me the link."
+  },
+  {
+   "key": "c005_pink_5",
+   "id": "c005",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 5,
+   "text": "Yes, please text me the link."
+  },
+  {
+   "key": "c005_pink_0",
+   "id": "c005",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 0,
+   "text": "Yes, please text me the link."
+  },
+  {
+   "key": "c006_babble_20",
+   "id": "c006",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 20,
+   "text": "Dân tôi đây"
+  },
+  {
+   "key": "c006_babble_10",
+   "id": "c006",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 10,
+   "text": "Dân cư đầy"
+  },
+  {
+   "key": "c006_babble_5",
+   "id": "c006",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 5,
+   "text": "Cảm ơn các bạn đã theo dõi."
+  },
+  {
+   "key": "c006_babble_0",
+   "id": "c006",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 0,
+   "text": "Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn"
+  },
+  {
+   "key": "c006_pink_20",
+   "id": "c006",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 20,
+   "text": "Dân tôi đi"
+  },
+  {
+   "key": "c006_pink_10",
+   "id": "c006",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 10,
+   "text": "Lưng tôi đi"
+  },
+  {
+   "key": "c006_pink_5",
+   "id": "c006",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 5,
+   "text": "Đừng cươi đây"
+  },
+  {
+   "key": "c006_pink_0",
+   "id": "c006",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 0,
+   "text": "Nên tươi đây"
+  },
+  {
+   "key": "c007_babble_20",
+   "id": "c007",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 20,
+   "text": "Tôi là Nguyễn Thị Lan, sinh ngày 5 tháng, 951993."
+  },
+  {
+   "key": "c007_babble_10",
+   "id": "c007",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 10,
+   "text": "Tôi là miễn Thị Lan sinh ngày 5 tháng 9-5-1993"
+  },
+  {
+   "key": "c007_babble_5",
+   "id": "c007",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 5,
+   "text": "Tôi làm những thị lan sinh này 5 tháng 951990"
+  },
+  {
+   "key": "c007_babble_0",
+   "id": "c007",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 0,
+   "text": "Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn"
+  },
+  {
+   "key": "c007_pink_20",
+   "id": "c007",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 20,
+   "text": "Tôi là Nguyễn Thị Lan sinh ngày 5 tháng, 951993."
+  },
+  {
+   "key": "c007_pink_10",
+   "id": "c007",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 10,
+   "text": "Tôi là Nguyễn Thị Lan sinh ngày 5 tháng, 951993."
+  },
+  {
+   "key": "c007_pink_5",
+   "id": "c007",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 5,
+   "text": "Tôi là miễn Thị Lan sinh ngày 5 tháng, 951993."
+  },
+  {
+   "key": "c007_pink_0",
+   "id": "c007",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 0,
+   "text": "Tôi mặc huyện Thị Lan sinh ngày 5 tháng, 951993"
+  },
+  {
+   "key": "c008_babble_20",
+   "id": "c008",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 20,
+   "text": "Tháng này, tôi bị cắt giảm giờ làm, nên chưa trả hết được."
+  },
+  {
+   "key": "c008_babble_10",
+   "id": "c008",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 10,
+   "text": "Tháng này, tôi bị cắt giảm giờ làm, nên chưa trả hết được."
+  },
+  {
+   "key": "c008_babble_5",
+   "id": "c008",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 5,
+   "text": "Tháng này tôi bị cắt giảm chờ lặng nên chưa trả hết đúng tính."
+  },
+  {
+   "key": "c008_babble_0",
+   "id": "c008",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 0,
+   "text": "Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn"
+  },
+  {
+   "key": "c008_pink_20",
+   "id": "c008",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 20,
+   "text": "Tháng này tôi bị cắt giảm giờ làm Nên chưa trả hết được"
+  },
+  {
+   "key": "c008_pink_10",
+   "id": "c008",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 10,
+   "text": "Tháng này tôi bị cách giảm giờ làm Nên chưa trả hết được"
+  },
+  {
+   "key": "c008_pink_5",
+   "id": "c008",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 5,
+   "text": "Tháng này tôi bị cách giảm giờ làm Nên chưa trả hết được"
+  },
+  {
+   "key": "c008_pink_0",
+   "id": "c008",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 0,
+   "text": "Tháng này tôi bị cách giảm giờ làm Nên chưa trả hết được"
+  },
+  {
+   "key": "c009_babble_20",
+   "id": "c009",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 20,
+   "text": "Mỗi tháng trả ít nhất là bao nhiêu?"
+  },
+  {
+   "key": "c009_babble_10",
+   "id": "c009",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 10,
+   "text": "Mỗi tháng trả ít nhất là bao nhiêu"
+  },
+  {
+   "key": "c009_babble_5",
+   "id": "c009",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 5,
+   "text": "Mỗi tháng trả tích nhất là bao nhiêu"
+  },
+  {
+   "key": "c009_babble_0",
+   "id": "c009",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 0,
+   "text": "Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn"
+  },
+  {
+   "key": "c009_pink_20",
+   "id": "c009",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 20,
+   "text": "Mỗi tháng trả ít nhất là bao nhiêu?"
+  },
+  {
+   "key": "c009_pink_10",
+   "id": "c009",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 10,
+   "text": "Mỗi tháng trả ít nhất là bao nhiêu?"
+  },
+  {
+   "key": "c009_pink_5",
+   "id": "c009",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 5,
+   "text": "Mỗi tháng trả ít nhất là bao nhiêu?"
+  },
+  {
+   "key": "c009_pink_0",
+   "id": "c009",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 0,
+   "text": "Mỗi tháng đã ít nhất là bao nhiêu"
+  },
+  {
+   "key": "c010_babble_20",
+   "id": "c010",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 20,
+   "text": "Được tôi chọn cách đó thứ sáu ngày 25 tháng 12 tôi trả"
+  },
+  {
+   "key": "c010_babble_10",
+   "id": "c010",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 10,
+   "text": "Được tôi chọn cách đó thư 6 ngày 25 tháng 12 tôi trả."
+  },
+  {
+   "key": "c010_babble_5",
+   "id": "c010",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 5,
+   "text": "Được tôi chọn cách đó thư 6 ngày 25 tháng 12 tôi trả."
+  },
+  {
+   "key": "c010_babble_0",
+   "id": "c010",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 0,
+   "text": "Tôi chọn cách đó thứ 6 ngày 25 tháng của Long Beach."
+  },
+  {
+   "key": "c010_pink_20",
+   "id": "c010",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 20,
+   "text": "Được tôi chọn cách đó thứ sáu ngày 25 tháng 12 tôi trả"
+  },
+  {
+   "key": "c010_pink_10",
+   "id": "c010",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 10,
+   "text": "Được tôi chọn cách đó thứ 6 ngày 25 tháng 12 tôi trả"
+  },
+  {
+   "key": "c010_pink_5",
+   "id": "c010",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 5,
+   "text": "Được tôi chọn cách đón thứ 6 ngày 25 tháng 12 tôi trả"
+  },
+  {
+   "key": "c010_pink_0",
+   "id": "c010",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 0,
+   "text": "Được tôi chọn cách đón thứ 6 ngày 25 tháng 12 tôi trả."
+  },
+  {
+   "key": "c011_babble_20",
+   "id": "c011",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 20,
+   "text": "Dân gửi đường đinh giúp tôi"
+  },
+  {
+   "key": "c011_babble_10",
+   "id": "c011",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 10,
+   "text": "Dân gửi đường đến giúp tù"
+  },
+  {
+   "key": "c011_babble_5",
+   "id": "c011",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 5,
+   "text": "Dân nên hãy đưa đưa giúp tôi"
+  },
+  {
+   "key": "c011_babble_0",
+   "id": "c011",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 0,
+   "text": "Dân mời tất cả những điều của chúng tôi."
+  },
+  {
+   "key": "c011_pink_20",
+   "id": "c011",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 20,
+   "text": "Dân gửi đường đinh giúp tôi"
+  },
+  {
+   "key": "c011_pink_10",
+   "id": "c011",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 10,
+   "text": "Chân đuổi đường đinh giúp tôi"
+  },
+  {
+   "key": "c011_pink_5",
+   "id": "c011",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 5,
+   "text": "Chân tuổi được Đinh giúp tôi"
+  },
+  {
+   "key": "c011_pink_0",
+   "id": "c011",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 0,
+   "text": "Dân tử vượt tinh chúc công"
+  },
+  {
+   "key": "c018_babble_20",
+   "id": "c018",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 20,
+   "text": "No, I am an AI assistant. How would you like to take care of the past due amount today?"
+  },
+  {
+   "key": "c018_babble_10",
+   "id": "c018",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 10,
+   "text": "No, I am an AI assistant. How would you like to take care of the past due amount today?"
+  },
+  {
+   "key": "c018_babble_5",
+   "id": "c018",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 5,
+   "text": "No, I am an AI assistant. How would you like to take care of the past due amount today?"
+  },
+  {
+   "key": "c018_babble_0",
+   "id": "c018",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 0,
+   "text": "No, I am an AI assistant. How would you like to take care of the past?"
+  },
+  {
+   "key": "c018_pink_20",
+   "id": "c018",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 20,
+   "text": "No, I am an AI assistant. How would you like to take care of the past due amount today?"
+  },
+  {
+   "key": "c018_pink_10",
+   "id": "c018",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 10,
+   "text": "No, I am an AI assistant. How would you like to take care of the past due amount today?"
+  },
+  {
+   "key": "c018_pink_5",
+   "id": "c018",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 5,
+   "text": "No, I am an AI assistant. How would you like to take care of the past due amount today?"
+  },
+  {
+   "key": "c018_pink_0",
+   "id": "c018",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 0,
+   "text": "No, I am an AI assistant. How would you like to take care of the past you am out today?"
+  },
+  {
+   "key": "c019_babble_20",
+   "id": "c019",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 20,
+   "text": "Thank you, and what is your date of birth?"
+  },
+  {
+   "key": "c019_babble_10",
+   "id": "c019",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 10,
+   "text": "Thank you, and what is your date of birth?"
+  },
+  {
+   "key": "c019_babble_5",
+   "id": "c019",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 5,
+   "text": "Thank you, and what is your date of birth?"
+  },
+  {
+   "key": "c019_babble_0",
+   "id": "c019",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 0,
+   "text": "Thank you, and what is your date of birth?"
+  },
+  {
+   "key": "c019_pink_20",
+   "id": "c019",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 20,
+   "text": "Thank you, and what is your date of birth?"
+  },
+  {
+   "key": "c019_pink_10",
+   "id": "c019",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 10,
+   "text": "Thank you, and what is your date of birth?"
+  },
+  {
+   "key": "c019_pink_5",
+   "id": "c019",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 5,
+   "text": "Thank you, and what is your date of birth?"
+  },
+  {
+   "key": "c019_pink_0",
+   "id": "c019",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 0,
+   "text": "Thank you, and what is your date of birth?"
+  },
+  {
+   "key": "c020_babble_20",
+   "id": "c020",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 20,
+   "text": "I have that recorded for $105 on Friday, December 18th. Would you like me to text you a secure payment link for that amount?"
+  },
+  {
+   "key": "c020_babble_10",
+   "id": "c020",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 10,
+   "text": "I have that recorded for $105 on Friday, December 18. Would you like me to text you a secure payment link for that amount?"
+  },
+  {
+   "key": "c020_babble_5",
+   "id": "c020",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 5,
+   "text": "I have that recorded for $105 on Friday, December 18. Would you like me to text you a secure payment link for that amount?"
+  },
+  {
+   "key": "c020_babble_0",
+   "id": "c020",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 0,
+   "text": "I have that recorded for $105 on Friday, December 18th. Would you like me to text you to secure payment link for that account?"
+  },
+  {
+   "key": "c020_pink_20",
+   "id": "c020",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 20,
+   "text": "I have that recorded for $105 on Friday, December 18th. Would you like me to text you a secure payment link for that amount?"
+  },
+  {
+   "key": "c020_pink_10",
+   "id": "c020",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 10,
+   "text": "I have that recorded for $105 on Friday, December 18th. Would you like me to text you a secure payment link for that amount?"
+  },
+  {
+   "key": "c020_pink_5",
+   "id": "c020",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 5,
+   "text": "I have that recorded for $105 on Friday, December 18th. Would you like me to text you a secure payment link for that amount?"
+  },
+  {
+   "key": "c020_pink_0",
+   "id": "c020",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 0,
+   "text": "I have that recorded for $105 on Friday, December 18th. Would you like me to text you a secure payment link for that amount?"
+  },
+  {
+   "key": "c021_babble_20",
+   "id": "c021",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 20,
+   "text": "Great to get started. Could you please tell me your full name and your date of birth?"
+  },
+  {
+   "key": "c021_babble_10",
+   "id": "c021",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 10,
+   "text": "Great to get started. Could you please tell me your full name and your date of birth?"
+  },
+  {
+   "key": "c021_babble_5",
+   "id": "c021",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 5,
+   "text": "Great to get started. Could you please tell me your full name and your date of birth?"
+  },
+  {
+   "key": "c021_babble_0",
+   "id": "c021",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 0,
+   "text": "It's great to get started. Could you please tell me your full name and date of birth?"
+  },
+  {
+   "key": "c021_pink_20",
+   "id": "c021",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 20,
+   "text": "Great to get started. Could you please tell me your full name and your date of birth?"
+  },
+  {
+   "key": "c021_pink_10",
+   "id": "c021",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 10,
+   "text": "Great to get started. Could you please tell me your full name and your date of birth?"
+  },
+  {
+   "key": "c021_pink_5",
+   "id": "c021",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 5,
+   "text": "Great to get started. Could you please tell me your full name and your date of birth?"
+  },
+  {
+   "key": "c021_pink_0",
+   "id": "c021",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 0,
+   "text": "Great to get started. Could you please tell me your full name and your date of birth?"
+  },
+  {
+   "key": "c022_babble_20",
+   "id": "c022",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 20,
+   "text": "Great, please give me the 8-digit ticket code printed under the barcode."
+  },
+  {
+   "key": "c022_babble_10",
+   "id": "c022",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 10,
+   "text": "Great! Please give me the 8-digit ticket code printed under the barcode."
+  },
+  {
+   "key": "c022_babble_5",
+   "id": "c022",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 5,
+   "text": "Great! Please give me the 8-digit ticket code printed under the barcode."
+  },
+  {
+   "key": "c022_babble_0",
+   "id": "c022",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 0,
+   "text": "Great! Please give me the eight digit ticket code. Print it on the barcode."
+  },
+  {
+   "key": "c022_pink_20",
+   "id": "c022",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 20,
+   "text": "Great! Please give me the 8-digit ticket code printed under the barcode."
+  },
+  {
+   "key": "c022_pink_10",
+   "id": "c022",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 10,
+   "text": "Great! Please give me the 8-digit ticket code printed under the barcode."
+  },
+  {
+   "key": "c022_pink_5",
+   "id": "c022",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 5,
+   "text": "Great! Please give me the 8 digit ticket code printed under the barcode."
+  },
+  {
+   "key": "c022_pink_0",
+   "id": "c022",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 0,
+   "text": "Great! Please give me the 8-digit ticket code printed under the barcode."
+  },
+  {
+   "key": "c023_babble_20",
+   "id": "c023",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 20,
+   "text": "please provide the eight-digit ticket code printed under the barcode, and I'll check that for you."
+  },
+  {
+   "key": "c023_babble_10",
+   "id": "c023",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 10,
+   "text": "please provide the eight digit ticket code printed under the barcode and I'll check that for you."
+  },
+  {
+   "key": "c023_babble_5",
+   "id": "c023",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 5,
+   "text": "please provide the eight digit ticket code printed under the barcode, and I'll check that for you."
+  },
+  {
+   "key": "c023_babble_0",
+   "id": "c023",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 0,
+   "text": "Please provide the eight-digit task tool printed under the market, and I'll check that."
+  },
+  {
+   "key": "c023_pink_20",
+   "id": "c023",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 20,
+   "text": "please provide the eight-digit ticket code printed under the barcode, and I'll check that for you."
+  },
+  {
+   "key": "c023_pink_10",
+   "id": "c023",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 10,
+   "text": "Please provide the 8-digit ticket code printed under the barcode, and I'll check that for you."
+  },
+  {
+   "key": "c023_pink_5",
+   "id": "c023",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 5,
+   "text": "Please provide the 8-digit ticket code printed under the barcode, and I'll check that for you."
+  },
+  {
+   "key": "c023_pink_0",
+   "id": "c023",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 0,
+   "text": "Please provide the 8-digit ticket code printed under the barcode, and I'll check that for you."
+  },
+  {
+   "key": "c024_babble_20",
+   "id": "c024",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 20,
+   "text": "Please give me the eight-digit ticket code printed under the barcode, and I'll check it for you."
+  },
+  {
+   "key": "c024_babble_10",
+   "id": "c024",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 10,
+   "text": "Please give me the eight digit ticket code printed under the barcode and I'll check it for you."
+  },
+  {
+   "key": "c024_babble_5",
+   "id": "c024",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 5,
+   "text": "Please give me the eight digit ticket code printed under the barcode, and I'll check it for you."
+  },
+  {
+   "key": "c024_babble_0",
+   "id": "c024",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 0,
+   "text": "with a free, the 38-digit ticket code printed under the barcode. And I'll check it for you."
+  },
+  {
+   "key": "c024_pink_20",
+   "id": "c024",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 20,
+   "text": "Please give me the eight digit ticket code printed under the barcode and I'll check it for."
+  },
+  {
+   "key": "c024_pink_10",
+   "id": "c024",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 10,
+   "text": "Please give me the eight digit ticket code printed under the barcode and I'll check it for you."
+  },
+  {
+   "key": "c024_pink_5",
+   "id": "c024",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 5,
+   "text": "Please give me the 8-digit ticket code printed under the barcode, and I'll check it for you."
+  },
+  {
+   "key": "c024_pink_0",
+   "id": "c024",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 0,
+   "text": "Please give me the 8-digit ticket code printed under the barcode, and I'll check it for you."
+  },
+  {
+   "key": "c025_babble_20",
+   "id": "c025",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 20,
+   "text": "I'm sorry, I still only have six digits. Could you please give me the full eight digit ticket code?"
+  },
+  {
+   "key": "c025_babble_10",
+   "id": "c025",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 10,
+   "text": "I'm sorry, I still only have six digits. Could you please give me the full eight-digit ticket code?"
+  },
+  {
+   "key": "c025_babble_5",
+   "id": "c025",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 5,
+   "text": "I'm sorry, I still only have six digits. Could you please give me the full eight-digit ticket code?"
+  },
+  {
+   "key": "c025_babble_0",
+   "id": "c025",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 0,
+   "text": "I'm sorry, I still only have six guests. Could you please give me the full-in certificate?"
+  },
+  {
+   "key": "c025_pink_20",
+   "id": "c025",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 20,
+   "text": "I'm sorry, I still only have six digits. Could you please give me the full eight digit ticket code?"
+  },
+  {
+   "key": "c025_pink_10",
+   "id": "c025",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 10,
+   "text": "I'm sorry, I still only have six digits. Could you please give me the full eight digit ticket code?"
+  },
+  {
+   "key": "c025_pink_5",
+   "id": "c025",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 5,
+   "text": "I'm sorry, I still only have six digits. Could you please give me the full eight-digit ticket code?"
+  },
+  {
+   "key": "c025_pink_0",
+   "id": "c025",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 0,
+   "text": "I'm sorry, I still only have six digits. Could you please give me the full eight-digit ticket code?"
+  },
+  {
+   "key": "c026_babble_20",
+   "id": "c026",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 20,
+   "text": "The smallest monthly payment is $105 for 12 months, with the final payment being $95.50. Would you like to set that up?"
+  },
+  {
+   "key": "c026_babble_10",
+   "id": "c026",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 10,
+   "text": "The smallest monthly payment is $105 for 12 months, with the final payment being $95.50. Would you like to set that up?"
+  },
+  {
+   "key": "c026_babble_5",
+   "id": "c026",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 5,
+   "text": "The smallest monthly payment is $105 for 12 months, with the final payment being $95.50. Would you like to set that up?"
+  },
+  {
+   "key": "c026_babble_0",
+   "id": "c026",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 0,
+   "text": "The smallest monthly payment is $105 for 12 months, with the final payment being $95.50. Would you like to sell that?"
+  },
+  {
+   "key": "c026_pink_20",
+   "id": "c026",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 20,
+   "text": "The smallest monthly payment is $105 for 12 months, with the final payment being $95.50. Would you like to set that up?"
+  },
+  {
+   "key": "c026_pink_10",
+   "id": "c026",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 10,
+   "text": "The smallest monthly payment is $105 for 12 months, with the final payment being $95.50. Would you like to set that up?"
+  },
+  {
+   "key": "c026_pink_5",
+   "id": "c026",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 5,
+   "text": "The smallest monthly payment is $105 for 12 months, with the final payment being $95.50. Would you like to set that up?"
+  },
+  {
+   "key": "c026_pink_0",
+   "id": "c026",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 0,
+   "text": "The smallest monthly payment is $105 for 12 months, with the final payment being $95.50. Would you like to set that up?"
+  },
+  {
+   "key": "c027_babble_20",
+   "id": "c027",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 20,
+   "text": "It was a pleasure helping you, Mr. Jackson. Goodbye and good luck."
+  },
+  {
+   "key": "c027_babble_10",
+   "id": "c027",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 10,
+   "text": "It was a pleasure helping you, Mr. Jackson. Goodbye and good luck."
+  },
+  {
+   "key": "c027_babble_5",
+   "id": "c027",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 5,
+   "text": "It was a pleasure helping you, Mr. Jackson. Goodbye and good luck."
+  },
+  {
+   "key": "c027_babble_0",
+   "id": "c027",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 0,
+   "text": "It was a pleasure helping you, Mr. Jackson. Goodbye and good luck."
+  },
+  {
+   "key": "c027_pink_20",
+   "id": "c027",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 20,
+   "text": "It was a pleasure helping you, Mr. Jackson. Goodbye and good luck."
+  },
+  {
+   "key": "c027_pink_10",
+   "id": "c027",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 10,
+   "text": "It was a pleasure helping you, Mr. Jackson. Goodbye and good luck."
+  },
+  {
+   "key": "c027_pink_5",
+   "id": "c027",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 5,
+   "text": "It was a pleasure helping you, Mr. Jackson. Goodbye and good luck."
+  },
+  {
+   "key": "c027_pink_0",
+   "id": "c027",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 0,
+   "text": "It was a pleasure helping you, Mr. Jackson. Goodbye and good luck."
+  },
+  {
+   "key": "c028_babble_20",
+   "id": "c028",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 20,
+   "text": "That's all set. I've recorded your payment of $105 for Friday, December 18. Would you like me to text you a secure payment link?"
+  },
+  {
+   "key": "c028_babble_10",
+   "id": "c028",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 10,
+   "text": "That's all set. I've recorded your payment of $105 for Friday, December 18. Would you like me to text you a secure payment link?"
+  },
+  {
+   "key": "c028_babble_5",
+   "id": "c028",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 5,
+   "text": "That's all set. I've recorded your payment of $105 for Friday, December 18. Would you like me to text you a secure payment link?"
+  },
+  {
+   "key": "c028_babble_0",
+   "id": "c028",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 0,
+   "text": "That's all set. I've recorded your payment of $105 for Friday, December 18th. Would you like me to text you a secure payment?"
+  },
+  {
+   "key": "c028_pink_20",
+   "id": "c028",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 20,
+   "text": "That's all set. I've recorded your payment of $105 for Friday, December 18. Would you like me to text you a secure payment link?"
+  },
+  {
+   "key": "c028_pink_10",
+   "id": "c028",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 10,
+   "text": "That's all set. I've recorded your payment of $105 for Friday, December 18. Would you like me to text you a secure payment link?"
+  },
+  {
+   "key": "c028_pink_5",
+   "id": "c028",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 5,
+   "text": "That's all set. I've recorded your payment of $105 for Friday, December 18. Would you like me to text you a secure payment link?"
+  },
+  {
+   "key": "c028_pink_0",
+   "id": "c028",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 0,
+   "text": "That's all set. I've recorded your payment of $105 for Friday, December 18th. Would you like me to text you a secure payment link?"
+  },
+  {
+   "key": "c029_babble_20",
+   "id": "c029",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 20,
+   "text": "Christmas Eve is not a federal public holiday in the USA, so the claim office will be open. Is there anything else I can do for you?"
+  },
+  {
+   "key": "c029_babble_10",
+   "id": "c029",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 10,
+   "text": "Christmas Eve is not a federal public holiday in the USA, so the claim office will be open. Is there anything else I can do for you?"
+  },
+  {
+   "key": "c029_babble_5",
+   "id": "c029",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 5,
+   "text": "Christmas Eve is not a federal public holiday in the USA, so the claim office will be open. Is there anything else I can do for you?"
+  },
+  {
+   "key": "c029_babble_0",
+   "id": "c029",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 0,
+   "text": "Christmas Eve is not a February public holiday in the USA, so the claim office will be open. Is there anything else I can do to love you?"
+  },
+  {
+   "key": "c029_pink_20",
+   "id": "c029",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 20,
+   "text": "Christmas Eve is not a federal public holiday in the USA, so the claim office will be open. Is there anything else I can do for you?"
+  },
+  {
+   "key": "c029_pink_10",
+   "id": "c029",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 10,
+   "text": "Christmas Eve is not a federal public holiday in the USA, so the claim office will be open. Is there anything else I can do for you?"
+  },
+  {
+   "key": "c029_pink_5",
+   "id": "c029",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 5,
+   "text": "Christmas Eve is not a federal public holiday in the USA, so the claim office will be open. Is there anything else I can do for you?"
+  },
+  {
+   "key": "c029_pink_0",
+   "id": "c029",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 0,
+   "text": "Christmas Eve is not a federal public holiday in the USA, so the claim office will be open. Is there anything else I can do for you?"
+  },
+  {
+   "key": "c030_babble_20",
+   "id": "c030",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 20,
+   "text": "I've sent that link to your phone. We've agreed to a monthly payment of $105 starting this Friday, December 18th. Thank you for your time, and have a good day. Goodbye."
+  },
+  {
+   "key": "c030_babble_10",
+   "id": "c030",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 10,
+   "text": "I've sent that link to your phone. We've agreed to a monthly payment of $105 starting this Friday, December 18. Thank you for your time and have a good day. Goodbye."
+  },
+  {
+   "key": "c030_babble_5",
+   "id": "c030",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 5,
+   "text": "I've sent that link to your phone. We've agreed to a monthly payment of $105 starting this Friday, December 18th. Thank you for your time and have a good day. Goodbye."
+  },
+  {
+   "key": "c030_babble_0",
+   "id": "c030",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 0,
+   "text": "I've sent that link to your phone. We've agreed to a monthly payment of $105 starting this Friday, December 18th. Thank you for your time, and have a good day. Goodbye."
+  },
+  {
+   "key": "c030_pink_20",
+   "id": "c030",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 20,
+   "text": "I've sent that link to your phone. We've agreed to a monthly payment of $105 starting this Friday, December 18th. Thank you for your time and have a good day. Goodbye."
+  },
+  {
+   "key": "c030_pink_10",
+   "id": "c030",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 10,
+   "text": "I've sent that link to your phone. We've agreed to a monthly payment of $105 starting this Friday, December 18th. Thank you for your time and have a good day. Goodbye."
+  },
+  {
+   "key": "c030_pink_5",
+   "id": "c030",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 5,
+   "text": "I've sent that link to your phone. We've agreed to a monthly payment of $105 starting this Friday, December 18th. Thank you for your time and have a good day. Goodbye."
+  },
+  {
+   "key": "c030_pink_0",
+   "id": "c030",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 0,
+   "text": "I've sent that link to your phone. We've agreed to a monthly payment of $105 starting this Friday, December 18th. Thank you for your time and have a good day. Goodbye."
+  },
+  {
+   "key": "c031_babble_20",
+   "id": "c031",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 20,
+   "text": "I'm sorry I couldn't."
+  },
+  {
+   "key": "c031_babble_10",
+   "id": "c031",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 10,
+   "text": "I'm sorry I couldn't."
+  },
+  {
+   "key": "c031_babble_5",
+   "id": "c031",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 5,
+   "text": "I'm sorry, I couldn't."
+  },
+  {
+   "key": "c031_babble_0",
+   "id": "c031",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 0,
+   "text": "I'm sorry."
+  },
+  {
+   "key": "c031_pink_20",
+   "id": "c031",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 20,
+   "text": "I'm sorry I couldn't."
+  },
+  {
+   "key": "c031_pink_10",
+   "id": "c031",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 10,
+   "text": "I'm sorry I couldn't."
+  },
+  {
+   "key": "c031_pink_5",
+   "id": "c031",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 5,
+   "text": "I'm sorry I couldn't."
+  },
+  {
+   "key": "c031_pink_0",
+   "id": "c031",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 0,
+   "text": "I'm sorry I couldn't."
+  },
+  {
+   "key": "c032_babble_20",
+   "id": "c032",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 20,
+   "text": "Of course, I'm passing you to a team member now, with a short summary so you won't need to repeat yourself."
+  },
+  {
+   "key": "c032_babble_10",
+   "id": "c032",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 10,
+   "text": "Of course, I'm passing you to a team member now, with a short summary so you won't need to repeat yourself."
+  },
+  {
+   "key": "c032_babble_5",
+   "id": "c032",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 5,
+   "text": "Of course, I'm passing you to a team member now, with a short summary so you won't need to repeat yourself."
+  },
+  {
+   "key": "c032_babble_0",
+   "id": "c032",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 0,
+   "text": "Of course, I'm passing you to a team member now with a short summary, so you won't need to repeat your past two months."
+  },
+  {
+   "key": "c032_pink_20",
+   "id": "c032",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 20,
+   "text": "Of course, I'm passing you to a team member now with a short summary so you won't need to repeat yourself."
+  },
+  {
+   "key": "c032_pink_10",
+   "id": "c032",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 10,
+   "text": "Of course, I'm passing you to a team member now with a short summary so you won't need to repeat yourself."
+  },
+  {
+   "key": "c032_pink_5",
+   "id": "c032",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 5,
+   "text": "Of course, I'm passing you to a team member now with a short summary so you won't need to repeat yourself."
+  },
+  {
+   "key": "c032_pink_0",
+   "id": "c032",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 0,
+   "text": "Of course, I'm passing you to a team member now with a short summary so you won't need to repeat yourself."
+  },
+  {
+   "key": "c033_babble_20",
+   "id": "c033",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 20,
+   "text": "I can't provide information on credit reports, but I can help you find a way to get this account current. Would you like to hear the payment options?"
+  },
+  {
+   "key": "c033_babble_10",
+   "id": "c033",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 10,
+   "text": "I can't provide information on credit reports, but I can help you find a way to get this account current. Would you like to hear the payment options?"
+  },
+  {
+   "key": "c033_babble_5",
+   "id": "c033",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 5,
+   "text": "I can't provide information on credit reports, but I can help you find a way to get this account current. Would you like to hear the payment options?"
+  },
+  {
+   "key": "c033_babble_0",
+   "id": "c033",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 0,
+   "text": "I can't provide information on credit reports, but I can help you find a way to get this amount. Would you like to hear the payment options?"
+  },
+  {
+   "key": "c033_pink_20",
+   "id": "c033",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 20,
+   "text": "I can't provide information on credit reports, but I can help you find a way to get this account current. Would you like to hear the payment options?"
+  },
+  {
+   "key": "c033_pink_10",
+   "id": "c033",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 10,
+   "text": "I can't provide information on credit reports, but I can help you find a way to get this account current. Would you like to hear the payment options?"
+  },
+  {
+   "key": "c033_pink_5",
+   "id": "c033",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 5,
+   "text": "I can't provide information on credit reports, but I can help you find a way to get this account current. Would you like to hear the payment options?"
+  },
+  {
+   "key": "c033_pink_0",
+   "id": "c033",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 0,
+   "text": "I can't provide information on credit reports, but I can help you find a way to get this account current. Would you like to hear the payment options?"
+  },
+  {
+   "key": "c034_babble_20",
+   "id": "c034",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 20,
+   "text": "I can help with that. May I have your full name and which day and time would you prefer? We have appointments Monday to Friday at 09 00 10 30 14 00 and 15 30."
+  },
+  {
+   "key": "c034_babble_10",
+   "id": "c034",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 10,
+   "text": "I can help with that. May I have your full name and which day and time would you prefer? We have appointments Monday to Friday at 09 00 10 30 14 00 and 15 30."
+  },
+  {
+   "key": "c034_babble_5",
+   "id": "c034",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 5,
+   "text": "I can help with that. May I have your full name and which day and time would you prefer? We have appointments Monday to Friday at 09, 00, 10, 30, 14, 00, and 15, 30."
+  },
+  {
+   "key": "c034_babble_0",
+   "id": "c034",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 0,
+   "text": "I can help you with that. May I have your full name and which day and time you prefer? We have appointments Monday to Friday at 0-9-0-0-10-30-14-00-15-30."
+  },
+  {
+   "key": "c034_pink_20",
+   "id": "c034",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 20,
+   "text": "I can help with that. May I have your full name and which day and time would you prefer? We have appointments Monday to Friday at 09 00 10 30 14 00 and 15 30."
+  },
+  {
+   "key": "c034_pink_10",
+   "id": "c034",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 10,
+   "text": "I can help with that. May I have your full name and which day and time would you prefer? We have appointments Monday to Friday at 09 00 10 30 14 00 and 15 30."
+  },
+  {
+   "key": "c034_pink_5",
+   "id": "c034",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 5,
+   "text": "I can help with that. May I have your full name and which day and time would you prefer? We have appointments Monday to Friday at 09 00 10 30 14 00 and 15 30."
+  },
+  {
+   "key": "c034_pink_0",
+   "id": "c034",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 0,
+   "text": "I can help with that. May I have your full name and which day and time would you prefer? We have appointments Monday to Friday at 09 00 10 30 14 00 and 50 30."
+  },
+  {
+   "key": "c035_babble_20",
+   "id": "c035",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 20,
+   "text": "I'm very sorry to hear about your job loss, Jordan. I will make a note of that for you."
+  },
+  {
+   "key": "c035_babble_10",
+   "id": "c035",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 10,
+   "text": "I'm very sorry to hear about your job loss, Jordan. I will make a note of that for you."
+  },
+  {
+   "key": "c035_babble_5",
+   "id": "c035",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 5,
+   "text": "I'm very sorry to hear about your job loss, Jordan. I will make a note of that for you."
+  },
+  {
+   "key": "c035_babble_0",
+   "id": "c035",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 0,
+   "text": "I'm very sorry to hear about your job loss. I will make a note of that."
+  },
+  {
+   "key": "c035_pink_20",
+   "id": "c035",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 20,
+   "text": "I'm very sorry to hear about your job loss, Jordan. I will make a note of that for you."
+  },
+  {
+   "key": "c035_pink_10",
+   "id": "c035",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 10,
+   "text": "I'm very sorry to hear about your job loss, Jordan. I will make a note of that for you."
+  },
+  {
+   "key": "c035_pink_5",
+   "id": "c035",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 5,
+   "text": "I'm very sorry to hear about your job loss, Jordan. I will make a note of that for you."
+  },
+  {
+   "key": "c035_pink_0",
+   "id": "c035",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 0,
+   "text": "I'm very sorry to hear about your job loss, Jordan. I will make a note of that for you."
+  },
+  {
+   "key": "c036_babble_20",
+   "id": "c036",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 20,
+   "text": "Great, for security. Could you please tell me your full name and date of birth?"
+  },
+  {
+   "key": "c036_babble_10",
+   "id": "c036",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 10,
+   "text": "Great, for security. Could you please tell me your full name and date of birth?"
+  },
+  {
+   "key": "c036_babble_5",
+   "id": "c036",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 5,
+   "text": "Great for security. Could you please tell me your full name and date of birth?"
+  },
+  {
+   "key": "c036_babble_0",
+   "id": "c036",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 0,
+   "text": "Great for security. Could you please tell me your full name and date of birth?"
+  },
+  {
+   "key": "c036_pink_20",
+   "id": "c036",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 20,
+   "text": "Great, for security, could you please tell me your full name and date of birth?"
+  },
+  {
+   "key": "c036_pink_10",
+   "id": "c036",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 10,
+   "text": "Great for security. Could you please tell me your full name and date of birth?"
+  },
+  {
+   "key": "c036_pink_5",
+   "id": "c036",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 5,
+   "text": "Great for security. Could you please tell me your full name and date of birth?"
+  },
+  {
+   "key": "c036_pink_0",
+   "id": "c036",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 0,
+   "text": "Great for security. Could you please tell me your full name and date of birth?"
+  },
+  {
+   "key": "c037_babble_20",
+   "id": "c037",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 20,
+   "text": "The smallest option is a hardship plan with 12 monthly payments of $105, with the last payment being $95.50. Would that work for you?"
+  },
+  {
+   "key": "c037_babble_10",
+   "id": "c037",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 10,
+   "text": "The smallest option is a hardship plan with 12 monthly payments of $105, with the last payment being $95.50. Would that work for you?"
+  },
+  {
+   "key": "c037_babble_5",
+   "id": "c037",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 5,
+   "text": "The smallest option is a hardship plan with 12 monthly payments of $105, with the last payment being $95.50. Would that work for you?"
+  },
+  {
+   "key": "c037_babble_0",
+   "id": "c037",
+   "lang": "en",
+   "noise": "babble",
+   "snr": 0,
+   "text": "The smallest option is a hardship. 12 monthly payments of $105, with the last payment being $95.50. Would that work for you?"
+  },
+  {
+   "key": "c037_pink_20",
+   "id": "c037",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 20,
+   "text": "The smallest option is a hardship plan with 12 monthly payments of $105, with the last payment being $95.50. Would that work for you?"
+  },
+  {
+   "key": "c037_pink_10",
+   "id": "c037",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 10,
+   "text": "The smallest option is a hardship plan with 12 monthly payments of $105, with the last payment being $95.50. Would that work for you?"
+  },
+  {
+   "key": "c037_pink_5",
+   "id": "c037",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 5,
+   "text": "The smallest option is a hardship plan with 12 monthly payments of $105, with the last payment being $95.50. Would that work for you?"
+  },
+  {
+   "key": "c037_pink_0",
+   "id": "c037",
+   "lang": "en",
+   "noise": "pink",
+   "snr": 0,
+   "text": "The smallest option is a hardship plan with 12 monthly payments of $105, with the last payment being $95.50. Would that work for you?"
+  },
+  {
+   "key": "c038_babble_20",
+   "id": "c038",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 20,
+   "text": "Và em xin lỗi vì sự nhầm lẫn hạ"
+  },
+  {
+   "key": "c038_babble_10",
+   "id": "c038",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 10,
+   "text": "Và em xin lỗi vì sự nhân lĩnh hạ"
+  },
+  {
+   "key": "c038_babble_5",
+   "id": "c038",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 5,
+   "text": "Và em xin lỗi vì sự nhân dị lệ"
+  },
+  {
+   "key": "c038_babble_0",
+   "id": "c038",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 0,
+   "text": "Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn"
+  },
+  {
+   "key": "c038_pink_20",
+   "id": "c038",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 20,
+   "text": "Dạ em, xin lỗi vì sự nhầm lệnh hạ"
+  },
+  {
+   "key": "c038_pink_10",
+   "id": "c038",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 10,
+   "text": "Và em xin lỗi vì sự nhân lệnh hạ"
+  },
+  {
+   "key": "c038_pink_5",
+   "id": "c038",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 5,
+   "text": "Và em xin lỗi vì sự nhìn lệnh hạng"
+  },
+  {
+   "key": "c038_pink_0",
+   "id": "c038",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 0,
+   "text": "Và em xin lỗi vì sự nhìn lệnh"
+  },
+  {
+   "key": "c039_babble_20",
+   "id": "c039",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 20,
+   "text": "Và em chào anh chị em là bé tợ lý ấy Ai của tài, chính Sơn Ca cuộc gọi này Được ghi âm cho em hỏi em đang nói chuyện với chị Nguyễn Thị Lan, phải không ạ?"
+  },
+  {
+   "key": "c039_babble_10",
+   "id": "c039",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 10,
+   "text": "Và em chào anh chị em là bé tởi Ai của tài Chính Sơn Ca của gọi này Được đi âm cho em hỏi em đang nói chuyện với chị Nguyễn Thị Lan Phải không ạ?"
+  },
+  {
+   "key": "c039_babble_5",
+   "id": "c039",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 5,
+   "text": "Và em chào anh chị em là bé tởi Hai cô bạn Chính sơn ca cuộc họa này Được đi âm cho em hỏi em Đang nói chuyện với chị Nguyễn Thư Lan Phải không ạ?"
+  },
+  {
+   "key": "c039_babble_0",
+   "id": "c039",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 0,
+   "text": "Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn"
+  },
+  {
+   "key": "c039_pink_20",
+   "id": "c039",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 20,
+   "text": "Và em chào anh chị em là bé trợ lý ấy Ai của tài chính Sơn Ca cuộc gọi này Được ký âm cho em hỏi em đang nói chuyện với chị Nguyễn Thị Lan Phải không nào"
+  },
+  {
+   "key": "c039_pink_10",
+   "id": "c039",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 10,
+   "text": "Và em chào anh chị em là bé tở ý Ai của tài Chính sơn ca cuộc gọi này Được gây âm cho em Hỏi em đang nói chuyện với chị Nguyễn Thị Lan Phải không nào"
+  },
+  {
+   "key": "c039_pink_5",
+   "id": "c039",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 5,
+   "text": "Chào em chào anh chị em là bé tởi Ai có tài Chính sơn cao thuộc loại này Được đi âm cho em Hỏi em đang nói chuyện với chị Nguyễn Thị Lan Phải không nè"
+  },
+  {
+   "key": "c039_pink_0",
+   "id": "c039",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 0,
+   "text": "Và em và anh chị em là bé bảy Ai có tạm Chính sân cao được gọi này Được với anh cha em Họ em đang nói chuyện với chị Nghĩa Thị Lan Phải không?"
+  },
+  {
+   "key": "c040_babble_20",
+   "id": "c040",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 20,
+   "text": "Dạ, bí khách vui lòng đọc lại giúp em, họ tên đầy đủ của mình, để em hoàn tất việc đặc định hẹn ạ."
+  },
+  {
+   "key": "c040_babble_10",
+   "id": "c040",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 10,
+   "text": "và quý khách vui lòng đọc lại giúp em họ tên đầy thú của mình để em hoàn thất việc đặc định em ạ"
+  },
+  {
+   "key": "c040_babble_5",
+   "id": "c040",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 5,
+   "text": "và vi khách vui lòng động lại giúp em. Họ tôn đầy chủ của mình để em hoàn thất việc đặc định này."
+  },
+  {
+   "key": "c040_babble_0",
+   "id": "c040",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 0,
+   "text": "Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn"
+  },
+  {
+   "key": "c040_pink_20",
+   "id": "c040",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 20,
+   "text": "Dạ quý khách vui lòng đọc lại giúp em Họ tên đầy đủ của mình Để em hoàn tất việc đặc định hẹn ạ"
+  },
+  {
+   "key": "c040_pink_10",
+   "id": "c040",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 10,
+   "text": "Dạ quý khách vui lòng đọc lại giúp em Họ tên đầy đủ của mình Để em hoàn thất việc đặc định hẹn hạ"
+  },
+  {
+   "key": "c040_pink_5",
+   "id": "c040",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 5,
+   "text": "Và quý khách vui lòng đọc lại giúp em Họ tên đầy chủ của mình Để em hoàn thất việc đặc định nghệ hạ"
+  },
+  {
+   "key": "c040_pink_0",
+   "id": "c040",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 0,
+   "text": "và quý khách vui lòng đọc lại giúp em họ tên đầy chủ của mình để em hoàn thất việc đặt tình nghệ"
+  },
+  {
+   "key": "c041_babble_20",
+   "id": "c041",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 20,
+   "text": "Và em đây, à em có thể giúp gì thêm cho quý khách không à?"
+  },
+  {
+   "key": "c041_babble_10",
+   "id": "c041",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 10,
+   "text": "Và em đây, à, em có thể chúc gì thêm cho quý khách không?"
+  },
+  {
+   "key": "c041_babble_5",
+   "id": "c041",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 5,
+   "text": "Dạ em đây em có thể giúp thêm cho quý khách không?"
+  },
+  {
+   "key": "c041_babble_0",
+   "id": "c041",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 0,
+   "text": "Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn"
+  },
+  {
+   "key": "c041_pink_20",
+   "id": "c041",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 20,
+   "text": "Và em đây, ạ em có thể giúp gì thêm cho quý khách không ạ?"
+  },
+  {
+   "key": "c041_pink_10",
+   "id": "c041",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 10,
+   "text": "Dạ em đây, à em có thể giúp gì thêm cho quý khách không à?"
+  },
+  {
+   "key": "c041_pink_5",
+   "id": "c041",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 5,
+   "text": "Dạ em đây à em có thể chúc gì thêm cho quý khách không bà?"
+  },
+  {
+   "key": "c041_pink_0",
+   "id": "c041",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 0,
+   "text": "Dạ em đây, ạ em có thể chúc gì thế cho quý khách không?"
+  },
+  {
+   "key": "c042_babble_20",
+   "id": "c042",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 20,
+   "text": "Và em, xin lỗi đã làm phiền em, sẽ gọi lại cho chị Lan. Sao em cảm ơn ạ ?"
+  },
+  {
+   "key": "c042_babble_10",
+   "id": "c042",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 10,
+   "text": "Và em, xin lỗi đã làm việc em, sẽ gọi lại cho chị Lan. Sao em cảm ơn."
+  },
+  {
+   "key": "c042_babble_5",
+   "id": "c042",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 5,
+   "text": "Và em, xin lỗi đã làm việc em, sẽ gọi lại cho chị Lan Sao em cảm ơn"
+  },
+  {
+   "key": "c042_babble_0",
+   "id": "c042",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 0,
+   "text": "Em, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh, anh"
+  },
+  {
+   "key": "c042_pink_20",
+   "id": "c042",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 20,
+   "text": "Dạ em, xin lỗi đã làm phiền em, sẽ gọi lại cho chị Lan. Sao em cảm ơn à?"
+  },
+  {
+   "key": "c042_pink_10",
+   "id": "c042",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 10,
+   "text": "Dạ em, xin lỗi đã làm việc em sẽ gọi lại cho chị Lan. Sao em cảm ơn à?"
+  },
+  {
+   "key": "c042_pink_5",
+   "id": "c042",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 5,
+   "text": "Dạ em, xin lỗi đã làm vì em sẽ gọi lại cho chị Lan. Sao em cảm ơn?"
+  },
+  {
+   "key": "c042_pink_0",
+   "id": "c042",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 0,
+   "text": "Và em, xin lỗi đã làm việc em sẽ quay lại cho chị Lan Sẵn em cảm ơn"
+  },
+  {
+   "key": "c043_babble_20",
+   "id": "c043",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 20,
+   "text": "Dạ em, xin lỗi, nhưng em cần xác minh danh tính của chị trước, khi trao đổi chi kiết à chị vui lòng cho em biết. Họ tên đầy đủ, và này tháng năm sinh của mình nhé."
+  },
+  {
+   "key": "c043_babble_10",
+   "id": "c043",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 10,
+   "text": "Dạ em, xin lỗi, nhưng em cần xác minh danh tính của chị trước Khi trao đổi chi kết à chị vui lòng cho em biết Họ tên đầy đủ và này tháng năm sinh của mình nhé"
+  },
+  {
+   "key": "c043_babble_5",
+   "id": "c043",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 5,
+   "text": "Dạ em, xin lỗi Nhưng em cần xác minh danh tính của chị trước Khi trao nội chia kết ả Chị vui lòng cho em biết Họ tên đầy đủ Và ngày tháng năm sinh của mình vậy"
+  },
+  {
+   "key": "c043_babble_0",
+   "id": "c043",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 0,
+   "text": "Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn"
+  },
+  {
+   "key": "c043_pink_20",
+   "id": "c043",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 20,
+   "text": "Dạ em, xin lỗi nhưng em cần xác minh danh tính của chị trước Khi trao đổi chi kiết à chị vui lòng cho em biết Họ tên đầy đủ và ngày tháng năm sinh của mình nhé"
+  },
+  {
+   "key": "c043_pink_10",
+   "id": "c043",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 10,
+   "text": "Dạ em, xin lỗi nhưng em cần xác minh danh tính của chị trước Khi trao đổi chi kiết à chị vui lòng cho em biết Họ tên đầy đủ và ngày tháng năm sinh của mình nhé"
+  },
+  {
+   "key": "c043_pink_5",
+   "id": "c043",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 5,
+   "text": "Dạ em, xin lỗi Nhưng em cần xác minh danh tính của chị trước Khi trao mỗi chi tiết ạ chị vui lòng cho em biết Họ tên đầy đủ Và ngày tháng năm sinh của mình nhé"
+  },
+  {
+   "key": "c043_pink_0",
+   "id": "c043",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 0,
+   "text": "Dạ em, xin lỗi vì em cần xác minh danh tính của chị trước Khi trao tụi chi tiết à chị Duy lòng cho em biết Họ tên đều tự và đành khả năng sinh của mình nè"
+  },
+  {
+   "key": "c044_babble_20",
+   "id": "c044",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 20,
+   "text": "và quý khách vui lòng đọc giúp em tám chữ số mã vé được in dưới mã vạch để em kiểm tra chúc mình ạ."
+  },
+  {
+   "key": "c044_babble_10",
+   "id": "c044",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 10,
+   "text": "Và quý khách vui lòng lòng giúp em 8 chữ số mã vé được in dưới mã vạch Để em kiểm tra chúc mình"
+  },
+  {
+   "key": "c044_babble_5",
+   "id": "c044",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 5,
+   "text": "Và ý khách viên lòng lòng giúp em 8 chữ số mã vé được in dưới mã bạch Để em kiểm tra chuyện mình"
+  },
+  {
+   "key": "c044_babble_0",
+   "id": "c044",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 0,
+   "text": "Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn"
+  },
+  {
+   "key": "c044_pink_20",
+   "id": "c044",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 20,
+   "text": "Và quý khách vui lòng đọc giúp em 8 chữ số mã vé được in dưới mã vạch Để em kiểm tra chúc mình à"
+  },
+  {
+   "key": "c044_pink_10",
+   "id": "c044",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 10,
+   "text": "Và quý khách vui lòng đọc giúp em 8 chữ số mã ghé được in dưới mã bạch Để em kiểm tra chúc mình là"
+  },
+  {
+   "key": "c044_pink_5",
+   "id": "c044",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 5,
+   "text": "Và quý khách vui lòng lọc giúp em 8 chữ số mã ghé được in dưới mã bạch Để em hiểm tra chúc mình"
+  },
+  {
+   "key": "c044_pink_0",
+   "id": "c044",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 0,
+   "text": "Và ký khách vui nồng lòng giúp em tám chiều số mã ghé được in dưới mã bạch để em hiểu cao chúc mình"
+  },
+  {
+   "key": "c045_babble_20",
+   "id": "c045",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 20,
+   "text": "Trước khi trao đổi chi tiết em cần xác nhận là em đang nói chuyện đúng người à"
+  },
+  {
+   "key": "c045_babble_10",
+   "id": "c045",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 10,
+   "text": "trước khi trao đổi chi tiết em cần xác nhận là em đang nói chuyện đúng người ạ."
+  },
+  {
+   "key": "c045_babble_5",
+   "id": "c045",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 5,
+   "text": "trước khi trao đổi chi tiết em cần xác nhận là em đang nói chuyện đúng người ta."
+  },
+  {
+   "key": "c045_babble_0",
+   "id": "c045",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 0,
+   "text": "Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn"
+  },
+  {
+   "key": "c045_pink_20",
+   "id": "c045",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 20,
+   "text": "Trước khi trao đổi chi tiết em cần xác nhận là em đang nói chuyện đúng người à"
+  },
+  {
+   "key": "c045_pink_10",
+   "id": "c045",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 10,
+   "text": "Trước khi trao đổi chi tiết em, cảnh sát nhận là em đang nói chuyện đúng người à."
+  },
+  {
+   "key": "c045_pink_5",
+   "id": "c045",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 5,
+   "text": "Trước khi trao đổi chi tiết em, cảnh sát nhận là em đang nói chuyện đúng người à?"
+  },
+  {
+   "key": "c045_pink_0",
+   "id": "c045",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 0,
+   "text": "Trước khi trao đổi chi tiết em cần xác nhận là em đang nói chuyện đúng người ạ"
+  },
+  {
+   "key": "c046_babble_20",
+   "id": "c046",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 20,
+   "text": "Đạ em đã đi nhận chị Lan Sẽ thanh toán một triệu năm trăm bốn mươi Hai nghìn đồng vào thứ sáu ngày hai mươi lăm tháng mười Hai đạ chị có mũi em gửi linh Thanh toán bảo mật qua tin nhắn cho chị không ạ"
+  },
+  {
+   "key": "c046_babble_10",
+   "id": "c046",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 10,
+   "text": "Đạ em đã ghi nhận chị Lan, sẽ thanh toán một triệu năm trong bốn nguy hai nghìn đồng vào thứ sáu ngày hai mươi lăm tháng mười. Hai đạ chị có muốn em gửi link thanh toán bảo mật qua tin nhắn cho chị không hả?"
+  },
+  {
+   "key": "c046_babble_5",
+   "id": "c046",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 5,
+   "text": "Đà em đã đi nhận chị Lan Sẽ thanh toán 1.542.000 đồng vào thứ 6 ngày 25 tháng 10 Hai đà, chị công muốn em gửi liên hệ thống thanh toán bảo vật qua tin nhắn cho chị không hả?"
+  },
+  {
+   "key": "c046_babble_0",
+   "id": "c046",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 0,
+   "text": "và em đã đi nhìn tổng la sẽ thanh toán một kiểu 540 hay nhìn đồng quả thứ sáu ngày 25 tháng 10 Thái Đại Công ứng ơn và mình tham phán bảo vật qua tin nhóm chơi chết cùng"
+  },
+  {
+   "key": "c046_pink_20",
+   "id": "c046",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 20,
+   "text": "Đạ em đã đi nhận chị Lan Sẽ thanh toán một triệu năm trong bốn mươi Hai nghìn đồng vào thứ sáu ngày hai mươi lăm tháng mười Hai đạ chị có mũi em gửi linh Thanh toán bảo mật qua tin nhắn cho chị không à"
+  },
+  {
+   "key": "c046_pink_10",
+   "id": "c046",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 10,
+   "text": "Là em đã ghi nhận chị Lan Sẽ thanh toán một chậu 540-2000 đồng vào thứ sáu ngày 25 tháng 10 Hai đà chị có mũi em gửi link Thanh toán bảo mật qua tin nhắn cho chị không ạ"
+  },
+  {
+   "key": "c046_pink_5",
+   "id": "c046",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 5,
+   "text": "Là em đã ghi nhận chị Lan Sẽ thanh toán 1 chậu 540-2000 đồng vào thứ 6 ngày 25 tháng 10 Hai à, chị có muốn em gửi li Thanh toán bảo mệnh qua tin nhắn cho chị không à"
+  },
+  {
+   "key": "c046_pink_0",
+   "id": "c046",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 0,
+   "text": "Cả em đã đi nhận chị La Sẽ thanh phán 1 giờ 540-2000 lần vào thứ 6 ngày 25 tháng 10 Hai à, chị không muốn em gửi Thanh phán bảo mật qua tin nhắn cho chị không à"
+  },
+  {
+   "key": "c047_babble_20",
+   "id": "c047",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 20,
+   "text": "và sổ số Hoa Mai xin chào quý khách em là bài trợ lý Tây. Ai cuộc gọi này được ghi âm quý khách cần kiểm tra giá số phải không ạ?"
+  },
+  {
+   "key": "c047_babble_10",
+   "id": "c047",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 10,
+   "text": "Và sổ số Hoa Mai xin chào quý khách em là bái trợ lý Tây. Ai cuộc gọi này được ghi âm quý khách cần kiểm tra giá số phải không ạ?"
+  },
+  {
+   "key": "c047_babble_5",
+   "id": "c047",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 5,
+   "text": "Và sổ số 3 mai xin chào quý khách em là bái trợ lý Tây Ai cuộc gọi này được ghi âm quý khách cần nhìn ra giá số phải không?"
+  },
+  {
+   "key": "c047_babble_0",
+   "id": "c047",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 0,
+   "text": "Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn"
+  },
+  {
+   "key": "c047_pink_20",
+   "id": "c047",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 20,
+   "text": "Và sổ số Hoa Mai xin chào quý khách em là bài trợ lý Tây Ai cuộc gọi này được ghi âm quý khách cần kiểm tra giá số phải không ạ?"
+  },
+  {
+   "key": "c047_pink_10",
+   "id": "c047",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 10,
+   "text": "Và sổ số khoa mai xin chào quý khách em là bài trợ lý Tây Ai cuộc gọi này được ghi âm quý khách cần kiểm tra giá số phải không ạ?"
+  },
+  {
+   "key": "c047_pink_5",
+   "id": "c047",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 5,
+   "text": "Và sầu số hoa bay xin chào quý khách em là bay trợ lý Tây Ai cuộc gọi này được ghi âm quý khách cần hiện tra ghé xuống phải không hả?"
+  },
+  {
+   "key": "c047_pink_0",
+   "id": "c047",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 0,
+   "text": "Và sầu số 3 bay xin chào quý khách em là bái cỡ lý tay Ai cũng gọi này được ghi âm quý khách cần hiện ta ghé xuống phải không?"
+  },
+  {
+   "key": "c048_babble_20",
+   "id": "c048",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 20,
+   "text": "Và thông tin chị cung cấp chưa chính xác à, chị vui lòng đọc lại Giúp em họ tên đầy đủ và này tháng năm sinh của mình nhé"
+  },
+  {
+   "key": "c048_babble_10",
+   "id": "c048",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 10,
+   "text": "Và thông tin chị cung cấp chưa chính xác À chị vui lòng đọc lại Giúp em họ tên đầy đủ Và này tháng năm sinh của mình nhé"
+  },
+  {
+   "key": "c048_babble_5",
+   "id": "c048",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 5,
+   "text": "Và thông tin chỉ cung cấp chưa chính xác À, vui lòng lọc lại Giúp em họ tên đầy đủ Và ngày tháng năm sinh của mình nhé"
+  },
+  {
+   "key": "c048_babble_0",
+   "id": "c048",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 0,
+   "text": "Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn"
+  },
+  {
+   "key": "c048_pink_20",
+   "id": "c048",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 20,
+   "text": "Và thông tin chị cung cấp chưa chính xác à, chị vui lòng đọc lại Giúp em họ tên đầy đủ và này tháng năm sinh của mình nhé"
+  },
+  {
+   "key": "c048_pink_10",
+   "id": "c048",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 10,
+   "text": "Là thông tin chị cung cấp chưa chính xác à Chị vui lòng đọc lại Giúp em họ tên đầy đủ Và này tháng năm sinh của mình nhé"
+  },
+  {
+   "key": "c048_pink_5",
+   "id": "c048",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 5,
+   "text": "Là thông tin chị cung cấp chưa chính xác à chị vui lòng động lại Giúp em họ tên đầy hủ và ngày tháng năm sinh của mình nhé"
+  },
+  {
+   "key": "c048_pink_0",
+   "id": "c048",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 0,
+   "text": "Là thông tin chỉ cung cấp chưa chính xác ảnh vụ lòng động lại Giúp em họ tên đầy hủ và ngày tháng 5 sinh của mình nhé"
+  },
+  {
+   "key": "c049_babble_20",
+   "id": "c049",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 20,
+   "text": "và em là trợ lý đảo của sổ số Hoàng Mai, nên em không thể thực hiện yêu cầu này được ạ quý khách, không muốn tiếp tục đặt lịch hẹn lĩnh thưởng, hay cần em hỗ trợ gì khác không ạ?"
+  },
+  {
+   "key": "c049_babble_10",
+   "id": "c049",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 10,
+   "text": "và em là cợ lý đảo của sổ số Hoàng Mai, nên em không thể thực hiện yêu cầu này được ạ quý khách. Ông muốn tiếp tục đặt mịch hẹn những thứ, hay cần em hỗ trợ gì khác không ạ?"
+  },
+  {
+   "key": "c049_babble_5",
+   "id": "c049",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 5,
+   "text": "Và em là cờ lý đạo của sổ số Hoàng Mai Nên em không thể thực hiện yêu cầu này Được à quý khác không muốn tiếp tục đặt mình thèm những thứ Hay cần em hỗ trợ gì khác không?"
+  },
+  {
+   "key": "c049_babble_0",
+   "id": "c049",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 0,
+   "text": "Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn"
+  },
+  {
+   "key": "c049_pink_20",
+   "id": "c049",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 20,
+   "text": "Và em là trợ lý ảo của sổ số hoa mai Nên em không thể thực hiện yêu cầu này được ạ quý khách Không muốn tiếp tục đặt lực hẹn lĩnh thưởng Hay cần em hỗ trợ gì khác không ạ?"
+  },
+  {
+   "key": "c049_pink_10",
+   "id": "c049",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 10,
+   "text": "Và em là cỡ lý ảo của sổ số hoa mai Nên em không thể thực hiện yêu cầu này Được à quý khách Không muốn tiếp tục đặt lực hẹn lĩnh thưởng Hay cần em hỗ trợ gì khác không ạ?"
+  },
+  {
+   "key": "c049_pink_5",
+   "id": "c049",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 5,
+   "text": "Và em là cỡ lý ảo của sổ số hoa mai Nên em không thể thực hiện yêu cầu này Được à quý khác Không muốn tiếp tục đặt được hẹn ủng thưởng Hay cần em hỗ trợ gì khác không hả?"
+  },
+  {
+   "key": "c049_pink_0",
+   "id": "c049",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 0,
+   "text": "Và em là cờ lý ảo của sổ số hoa mai Nên em không thể phục hiện yêu cầu này Nhưng ta quý khác không muốn tiếp tục đặt mẹ hẹn ủng hộ Hay cần em ngủ cỡ gì khác không?"
+  },
+  {
+   "key": "c050_babble_20",
+   "id": "c050",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 20,
+   "text": "Dạ vấn ạ Để đảm bảo bảo mật chị vui Lòng cho em Xin đầy đủ họ tên Và ngày tháng năm sinh cùng mình nhé"
+  },
+  {
+   "key": "c050_babble_10",
+   "id": "c050",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 10,
+   "text": "Dạ vấn ạ Để đảm bảo bảo mật chị vui Lòng cho em Xin đầy đủ họ tên Và ngày tháng năm sinh của mình nhé"
+  },
+  {
+   "key": "c050_babble_5",
+   "id": "c050",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 5,
+   "text": "Dạ vâng ạ Để đảm bảo bảo mật chị vui Lo cho em Xin đầy đủ họ tên Và ngày tháng năm xin cùng mình nhé"
+  },
+  {
+   "key": "c050_babble_0",
+   "id": "c050",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 0,
+   "text": "Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn"
+  },
+  {
+   "key": "c050_pink_20",
+   "id": "c050",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 20,
+   "text": "Dạ vấn ả Để đảm bảo bảo mật chị vui Lòng cho em Xin đầy đủ họ tên Và ngày tháng năm sinh của mình nhé"
+  },
+  {
+   "key": "c050_pink_10",
+   "id": "c050",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 10,
+   "text": "Dạ vấn ả Để đảm bảo bảo mật chỉ vui Long cho em Xin đầy đủ họ tên Và ngày tháng năm sinh của mình nhé"
+  },
+  {
+   "key": "c050_pink_5",
+   "id": "c050",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 5,
+   "text": "Gã vấn hạp Để đảm bảo bảo mật chị Ngu Lo cho em Xin đẩy đùa họ tên Và ngày tháng năm sinh cùng mình nhé"
+  },
+  {
+   "key": "c050_pink_0",
+   "id": "c050",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 0,
+   "text": "Là đánh hạng, để đảm bảo bảo mạnh sự lưu, do quen Xin đề vụ họ tới và ngày tháng năm xin cùng mình nghe"
+  },
+  {
+   "key": "c051_babble_20",
+   "id": "c051",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 20,
+   "text": "Dạ quý, khép muốn thẹn vào lúc mười bốn, không ngày hai mươi lăm tháng mười hai thứ năm này, đúng không ạ?"
+  },
+  {
+   "key": "c051_babble_10",
+   "id": "c051",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 10,
+   "text": "Dạ quy, khép muốn hẹn vào lúc 14, không ngày 25 tháng 12 thứ năm này đúng không hả?"
+  },
+  {
+   "key": "c051_babble_5",
+   "id": "c051",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 5,
+   "text": "Và y, thấp 4 và bút 14 Không ngại 25 tháng người 2 thứ 5 này Đúng không?"
+  },
+  {
+   "key": "c051_babble_0",
+   "id": "c051",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 0,
+   "text": "Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn"
+  },
+  {
+   "key": "c051_pink_20",
+   "id": "c051",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 20,
+   "text": "Dạ quý, khách muốn thẹn vào lúc 14, không ngày 25 tháng 12 thứ năm này đúng không ạ?"
+  },
+  {
+   "key": "c051_pink_10",
+   "id": "c051",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 10,
+   "text": "Dạ quý, hết muôn thẻ vào lúc 14, không ngày 25 tháng 12 thứ năm này đúng không ạ?"
+  },
+  {
+   "key": "c051_pink_5",
+   "id": "c051",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 5,
+   "text": "Dạ quý, hết múa thẻ vào lúc 14, không ngại 25 tháng 12 thứ 5 này đúng không hả?"
+  },
+  {
+   "key": "c051_pink_0",
+   "id": "c051",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 0,
+   "text": "Chả tiên, hết mối thẻ và bức nội phố, không ngại 25 tháng 12 năm này đúng không?"
+  },
+  {
+   "key": "c052_babble_20",
+   "id": "c052",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 20,
+   "text": "Dạ vâng, để đảm bảo bảo mật chỉ vui, lòng cho em. Xin thọ tên đầy đủ, và ngày tháng năm xin của mình được không ạ?"
+  },
+  {
+   "key": "c052_babble_10",
+   "id": "c052",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 10,
+   "text": "Dạ vâng, để đảm bảo bảo mật chỉ vui, lòng cho em. Xin thọ tên đầy đủ, và ngày tháng năm sinh của mình được không ạ?"
+  },
+  {
+   "key": "c052_babble_5",
+   "id": "c052",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 5,
+   "text": "Dạ vâng, để đảm bảo bảo mật sự vui làm cho em Xin họ tên định Và ngày tháng năm sinh của mình được không ạ?"
+  },
+  {
+   "key": "c052_babble_0",
+   "id": "c052",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 0,
+   "text": "Và hôm nay, để đảm bảo mạng của mình, sĩ viên của em, xin học tên đi, và ngày sáng nay xin hồi hộp hộp."
+  },
+  {
+   "key": "c052_pink_20",
+   "id": "c052",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 20,
+   "text": "Dạ vâng, để đảm bảo bảo mật chỉ vui lòng cho em. Xin thọ tên đầy đủ, và ngày tháng năm xin của mình được không ạ?"
+  },
+  {
+   "key": "c052_pink_10",
+   "id": "c052",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 10,
+   "text": "Dạ vâng, để đảm bảo bảo mật chí vui lòng cho em. Xin thọ tên đầy đủ và ngày tháng năm sinh của mình được không ạ?"
+  },
+  {
+   "key": "c052_pink_5",
+   "id": "c052",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 5,
+   "text": "Dạ vâng, để đảm bảo bảo mật chỉ vui lòng cho em. Xin họ tên đầy đủ, và ngày tháng năm sinh của mình được không ạ?"
+  },
+  {
+   "key": "c052_pink_0",
+   "id": "c052",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 0,
+   "text": "Dạ vâng để đảm bảo bảo mật chỉ ưu, ngon cho em Xin họ tên đầy cụ và ngày tháng năm sinh của mình được không ạ?"
+  },
+  {
+   "key": "c053_babble_20",
+   "id": "c053",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 20,
+   "text": "Và em cảm ơn chị Lan Em gọi về khoản vay tiêu dùng của chị Tài Tài, chính Sơn Ca."
+  },
+  {
+   "key": "c053_babble_10",
+   "id": "c053",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 10,
+   "text": "Và em cảm ơn chị là em quại để khoản vay tiêu dụ của chị Tài Tài, chính Sơn Căng"
+  },
+  {
+   "key": "c053_babble_5",
+   "id": "c053",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 5,
+   "text": "Và em cảm ơn chị là em quại để khoảng vây tiêu dụ chị tài tài Chính sân canh"
+  },
+  {
+   "key": "c053_babble_0",
+   "id": "c053",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 0,
+   "text": "Em cảm ơn chị đã em hoài hình Cảm ơn chị đã tạo ra Chí sân cảm ơn"
+  },
+  {
+   "key": "c053_pink_20",
+   "id": "c053",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 20,
+   "text": "Và em cảm ơn chị Lan Em gọi về khoản vay tiêu dùng của chị Tài Tài, chính Sơn Ca."
+  },
+  {
+   "key": "c053_pink_10",
+   "id": "c053",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 10,
+   "text": "Và em cảm tâm chị Lan Em gọi về khoản vay tiêu dùng của chị Tài Tài, chính Sơn Ca."
+  },
+  {
+   "key": "c053_pink_5",
+   "id": "c053",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 5,
+   "text": "Và em cảm ơn chị Lan Em Gọi về khoản vay tiêu Chủ của chị Tài Tài Chính Sơn Căng"
+  },
+  {
+   "key": "c053_pink_0",
+   "id": "c053",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 0,
+   "text": "Dạ em cảm thân chị La Thang Quả về khoản bay tiêu Chủ của chị Tài Tạng Chính Sơn Trăng"
+  },
+  {
+   "key": "c054_babble_20",
+   "id": "c054",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 20,
+   "text": "Dạ đây, là tấn đề công việc cá nhân nên em cần xác minh danh tính của chị, trước à chị vui lòng cho em. Xin lại, họ tên đầy đủ, và ngày tháng năm, sinh của mình nhé."
+  },
+  {
+   "key": "c054_babble_10",
+   "id": "c054",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 10,
+   "text": "Dạ đây, là ấn đề công việc cá nhân nên em cần xác minh danh tính của chị. Trước à chị chui lòng cho em. Xin lại, họ tên đầy đủ và này tháng năm, sinh của mình nhé."
+  },
+  {
+   "key": "c054_babble_5",
+   "id": "c054",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 5,
+   "text": "Và đây là ấn đề công việc cá nhân nên em cực xác minh danh tính của chị Trúc Hà Chị chui lòng cho em Xin lại họ tên đại thủ và này tháng năm sinh của mình"
+  },
+  {
+   "key": "c054_babble_0",
+   "id": "c054",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 0,
+   "text": "Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn"
+  },
+  {
+   "key": "c054_pink_20",
+   "id": "c054",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 20,
+   "text": "Dạ đây là tấn đề công dịp cá nhân Nên em cần xác minh danh tính của chị Trước tạ chị vui lòng cho em Xin lại Họ tên đầy đủ Và ngày tháng năm Xin của mình nhé"
+  },
+  {
+   "key": "c054_pink_10",
+   "id": "c054",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 10,
+   "text": "Dạ đây là vấn đề công việc cá nhân Nên em cần xác minh danh tính của chị Trước hạ chị vui lòng cho em Xin lại họ tên đầy đủ Và ngày tháng năm Xin của mình nhé"
+  },
+  {
+   "key": "c054_pink_5",
+   "id": "c054",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 5,
+   "text": "Dạ đây là vấn đề công việc cá nhân nên em cần xác minh danh chính của chị Trước tạ chị Ui, lòng cho em Xin lại, họ tên đầy đủ và ngày tháng năm Xin của mình nhé"
+  },
+  {
+   "key": "c054_pink_0",
+   "id": "c054",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 0,
+   "text": "Và đây là vấn đề công việc cá nhân nên em cận xác nhân dân chính của chị trước hạ ý ưu lòng quen Xin lại họ tên đầy đủ và đầy tháng 5 Xin của mình nhé"
+  },
+  {
+   "key": "c055_babble_20",
+   "id": "c055",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 20,
+   "text": "Và em rất tiếc, nhưng em không thể ghi nhận thông tin này khi chưa xác minh được danh tính ạ chỉ vui lòng cho em, sinh lại. Họ tên đầy đủ, và ngày tháng nông sinh của mình nhé."
+  },
+  {
+   "key": "c055_babble_10",
+   "id": "c055",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 10,
+   "text": "Và em rất tiếc, nhưng em không thể ghi nhận thông tin này khi chưa xác minh được danh tính ạ chị Rui lòng cho em, sinh lại, họ tên đầy đủ, và ngày tháng năm sinh của mình nhé."
+  },
+  {
+   "key": "c055_babble_5",
+   "id": "c055",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 5,
+   "text": "Và em rất tiếc Nhưng em không thể ghi nhận thông tin này Khi chưa xác minh được danh tính À chị vui lòng cho em Xin lại Họ tên đầy đủ Và ngày tháng năm sinh của mình"
+  },
+  {
+   "key": "c055_babble_0",
+   "id": "c055",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 0,
+   "text": "Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn"
+  },
+  {
+   "key": "c055_pink_20",
+   "id": "c055",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 20,
+   "text": "Và em rất tiếc Nhưng em không thể ghi nhận thông tin này Khi chưa xác minh được danh tính ạ chỉ vui lòng cho em Xin lại Họ tên đầy đủ Và ngày tháng nông sinh của mình nhé"
+  },
+  {
+   "key": "c055_pink_10",
+   "id": "c055",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 10,
+   "text": "Và em rất tiếc Nhưng em không thể ghi nhận thông tin này Khi chưa xác minh được danh tính ạ chị vui lòng cho em Xin lại Họ tên đầy vũ Và ngày tháng năm sinh của mình nhé"
+  },
+  {
+   "key": "c055_pink_5",
+   "id": "c055",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 5,
+   "text": "Và em rất tiếc Nhưng em không thể ghi nhận thông tin này Khi chưa xác minh được danh tính ạ chỉ vui Lòng cho em Xin lại Họ tên đầy thủ Và nàng tháng long sinh của mình nhé"
+  },
+  {
+   "key": "c055_pink_0",
+   "id": "c055",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 0,
+   "text": "Và em đứt ước, nhưng em không thể thi nhận thân cung này Khi chưa xác minh được danh tính ạ chị Duy lòng cho em Xin lại, họ tên đầy tử và ngày tháng năm sinh của mình nhé"
+  },
+  {
+   "key": "c056_babble_20",
+   "id": "c056",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 20,
+   "text": "Và phương án trả ít nhất mỗi tháng là gói mười, hai tháng với số tiền mỗi tháng là một triệu năm trăm bốn ngươi hai nghìn đồng, và kỳ cuối là một triệu năm trăm ba mươi tám nhìn đồng. Hả chị, con muốn trọn ngói này không ạ?"
+  },
+  {
+   "key": "c056_babble_10",
+   "id": "c056",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 10,
+   "text": "Và phương án trả ít nhất mỗi tháng là mỗi người, hai tháng với số tiền mỗi tháng là 1 triệu 540, 2.000 đồng, và kỳ cuối là 1 triệu 538.000 đồng. Hả chị có muốn trọn ngói này không ạ?"
+  },
+  {
+   "key": "c056_babble_5",
+   "id": "c056",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 5,
+   "text": "Và phương án trả ít nhất mỗi tháng là mỗi người 2 tháng với số tiền mỗi tháng là 1 triệu 542.000 đồng Và tiền cuối là 1 triệu 538.000 đồng Hạ Chị có muốn trọn nói này không ạ?"
+  },
+  {
+   "key": "c056_babble_0",
+   "id": "c056",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 0,
+   "text": "Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn"
+  },
+  {
+   "key": "c056_pink_20",
+   "id": "c056",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 20,
+   "text": "Và phương án trả ít nhất mỗi tháng là gói 10, 2 tháng với số tiền mỗi tháng là 1.540, 2.000 đồng Và kỳ cuối là 1.538.000 đồng Hả chị, con muốn trọn ngói này không ạ?"
+  },
+  {
+   "key": "c056_pink_10",
+   "id": "c056",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 10,
+   "text": "Và phương án trả ít nhất mỗi tháng là tối 10, 2 tháng với số tiền mỗi tháng là 1 triệu 540, 2 nghìn đồng Và kỳ cuối là 1 triệu 538 nghìn đồng Hả chị có muốn trọn ngói này không ạ?"
+  },
+  {
+   "key": "c056_pink_5",
+   "id": "c056",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 5,
+   "text": "Và phương án trả ít nhất mỗi tháng là mỗi người 2 tháng với số tiền mỗi tháng là 1 triệu 540, 2.000 đồng Và kỳ cuối là 1 triệu 538,000 đồng Hả chị có muốn trọn ngói này không hả?"
+  },
+  {
+   "key": "c056_pink_0",
+   "id": "c056",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 0,
+   "text": "Giả thư án giả ít nhất mỗi tháng là mối lượng 2 tháng với số tiền mỗi tháng là 1.540.000 đồng, và kỳ cuối là 1.538.000 đồng, mà chỉ có muốn trọng nói này không phải."
+  },
+  {
+   "key": "c057_babble_20",
+   "id": "c057",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 20,
+   "text": "Dạ em, xin lỗi vì đã làm phiền anh chị. À em, chào anh chị."
+  },
+  {
+   "key": "c057_babble_10",
+   "id": "c057",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 10,
+   "text": "Dạ em xin lỗi vì đã làm phiền anh chị Dạ em chào anh chị"
+  },
+  {
+   "key": "c057_babble_5",
+   "id": "c057",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 5,
+   "text": "Em xin lỗi vì đã làm phiền anh chị Và em chào anh chị"
+  },
+  {
+   "key": "c057_babble_0",
+   "id": "c057",
+   "lang": "vi",
+   "noise": "babble",
+   "snr": 0,
+   "text": "Em chào anh chị."
+  },
+  {
+   "key": "c057_pink_20",
+   "id": "c057",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 20,
+   "text": "Dạ em xin lỗi vì đã làm phiền anh chị. Dạ em chào anh chị."
+  },
+  {
+   "key": "c057_pink_10",
+   "id": "c057",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 10,
+   "text": "Dạ em xin lỗi vì đã làm phiền anh chị. Dạ em chào anh chị."
+  },
+  {
+   "key": "c057_pink_5",
+   "id": "c057",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 5,
+   "text": "Dạ em xin lỗi vì đã làm phiền anh chị. Dạ em chào anh chị."
+  },
+  {
+   "key": "c057_pink_0",
+   "id": "c057",
+   "lang": "vi",
+   "noise": "pink",
+   "snr": 0,
+   "text": "Dạ em xin lỗi vì đã làm phiền anh chị Hạ em chào anh chị"
+  }
+ ],
+ "gpu_mb": 1454
+}

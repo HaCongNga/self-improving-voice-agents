@@ -1,0 +1,18 @@
+--- chat_template.jinja (Qwen/Qwen3.5-9B, official)
++++ chat_template.jinja (one change for tau-Voice)
+@@ -1,3 +1,4 @@
++{#- Qwen3.5-9B official chat template with ONE change, marked below. -#}
+ {%- set image_count = namespace(value=0) %}
+ {%- set video_count = namespace(value=0) %}
+ {%- macro render_content(content, do_vision_count, is_system_content=false) %}
+@@ -82,7 +83,9 @@
+     {%- set content = render_content(message.content, true)|trim %}
+     {%- if message.role == "system" %}
+         {%- if not loop.first %}
+-            {{- raise_exception('System message must be at the beginning.') }}
++            {#- tau-Voice change (12-25): LiveKit adds a system note mid-call (results the caller did not hear).
++                The official template raises here; render it in place as a ChatML system turn, as Gemma 4's template does. -#}
++            {{- '<|im_start|>system\n' + content + '<|im_end|>\n' }}
+         {%- endif %}
+     {%- elif message.role == "user" %}
+         {{- '<|im_start|>' + message.role + '\n' + content + '<|im_end|>' + '\n' }}

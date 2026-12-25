@@ -1,0 +1,633 @@
+{
+ "engine": "fw-int8",
+ "task": "lang",
+ "tag": "r1",
+ "load_s": 3.8,
+ "items": [
+  {
+   "id": "c000",
+   "lang": "en",
+   "ms": 521.4,
+   "text": "Yes, this is Jordan.",
+   "language": "en",
+   "language_probability": 1.0
+  },
+  {
+   "id": "c001",
+   "lang": "en",
+   "ms": 294.3,
+   "text": "My name is Jordan Lee, and my date of birth is March 14, 1988.",
+   "language": "en",
+   "language_probability": 0.999
+  },
+  {
+   "id": "c002",
+   "lang": "en",
+   "ms": 204.4,
+   "text": "I lost my job last month. I cannot pay all of it right now.",
+   "language": "en",
+   "language_probability": 1.0
+  },
+  {
+   "id": "c003",
+   "lang": "en",
+   "ms": 334.2,
+   "text": "What is the smallest monthly payment?",
+   "language": "en",
+   "language_probability": 1.0
+  },
+  {
+   "id": "c004",
+   "lang": "en",
+   "ms": 171.8,
+   "text": "Okay, I will take that. I can pay on Friday, December 18.",
+   "language": "en",
+   "language_probability": 1.0
+  },
+  {
+   "id": "c005",
+   "lang": "en",
+   "ms": 150.3,
+   "text": "Yes, please text me the link.",
+   "language": "en",
+   "language_probability": 0.997
+  },
+  {
+   "id": "c006",
+   "lang": "vi",
+   "ms": 171.3,
+   "text": "Dân tôi đây",
+   "language": "vi",
+   "language_probability": 0.995
+  },
+  {
+   "id": "c007",
+   "lang": "vi",
+   "ms": 233.8,
+   "text": "Tôi là Nguyễn Thị Lan sinh này 5 tháng, 95-1993.",
+   "language": "vi",
+   "language_probability": 0.999
+  },
+  {
+   "id": "c008",
+   "lang": "vi",
+   "ms": 196.1,
+   "text": "Tháng này, tôi bị cắt giảm giờ làm, nên chưa trả hết được.",
+   "language": "vi",
+   "language_probability": 0.999
+  },
+  {
+   "id": "c009",
+   "lang": "vi",
+   "ms": 189.3,
+   "text": "Mỗi tháng trả ít nhất là bao nhiêu?",
+   "language": "vi",
+   "language_probability": 0.999
+  },
+  {
+   "id": "c010",
+   "lang": "vi",
+   "ms": 263.0,
+   "text": "Được tôi chọn cách đó thứ sáu ngày 25 tháng 12 tôi trả.",
+   "language": "vi",
+   "language_probability": 0.999
+  },
+  {
+   "id": "c011",
+   "lang": "vi",
+   "ms": 402.8,
+   "text": "Dân gửi đường đinh giúp tôi.",
+   "language": "vi",
+   "language_probability": 0.999
+  },
+  {
+   "id": "c012",
+   "lang": "id",
+   "ms": 434.0,
+   "text": "Ya saya sendiri.",
+   "language": "id",
+   "language_probability": 0.992
+  },
+  {
+   "id": "c013",
+   "lang": "id",
+   "ms": 106.8,
+   "text": "Nama saya Dewi Lestari tanggal lahir 21 Juli 1992.",
+   "language": "id",
+   "language_probability": 0.991
+  },
+  {
+   "id": "c014",
+   "lang": "id",
+   "ms": 89.2,
+   "text": "Saya baru, kenapa? Jadi tidak bisa bayar semuanya.",
+   "language": "id",
+   "language_probability": 0.998
+  },
+  {
+   "id": "c015",
+   "lang": "id",
+   "ms": 88.2,
+   "text": "Berapa cicilan paling kecil per bulan?",
+   "language": "id",
+   "language_probability": 0.998
+  },
+  {
+   "id": "c016",
+   "lang": "id",
+   "ms": 96.9,
+   "text": "Baik saya, ambil itu, saya bayar hari Jumat tanggal 18 Desember.",
+   "language": "id",
+   "language_probability": 0.997
+  },
+  {
+   "id": "c017",
+   "lang": "id",
+   "ms": 162.0,
+   "text": "Ya tolong tirim linknya.",
+   "language": "id",
+   "language_probability": 0.994
+  },
+  {
+   "id": "c018",
+   "lang": "en",
+   "ms": 308.8,
+   "text": "No, I am an AI assistant. How would you like to take care of the past due amount today?",
+   "language": "en",
+   "language_probability": 1.0
+  },
+  {
+   "id": "c019",
+   "lang": "en",
+   "ms": 245.8,
+   "text": "Thank you, and what is your date of birth?",
+   "language": "en",
+   "language_probability": 1.0
+  },
+  {
+   "id": "c020",
+   "lang": "en",
+   "ms": 481.5,
+   "text": "I have that recorded for $105 on Friday, December 18th. Would you like me to text you a secure payment link for that amount?",
+   "language": "en",
+   "language_probability": 1.0
+  },
+  {
+   "id": "c021",
+   "lang": "en",
+   "ms": 215.2,
+   "text": "Great to get started. Could you please tell me your full name and your date of birth?",
+   "language": "en",
+   "language_probability": 1.0
+  },
+  {
+   "id": "c022",
+   "lang": "en",
+   "ms": 212.7,
+   "text": "Great, please give me the eight digit ticket code printed under the barcode.",
+   "language": "en",
+   "language_probability": 1.0
+  },
+  {
+   "id": "c023",
+   "lang": "en",
+   "ms": 403.5,
+   "text": "please provide the eight-digit ticket code printed under the barcode, and I'll check that for you.",
+   "language": "en",
+   "language_probability": 1.0
+  },
+  {
+   "id": "c024",
+   "lang": "en",
+   "ms": 611.1,
+   "text": "please give me the eight digit ticket code printed under the barcode and I'll check it for.",
+   "language": "en",
+   "language_probability": 1.0
+  },
+  {
+   "id": "c025",
+   "lang": "en",
+   "ms": 198.1,
+   "text": "I'm sorry, I still only have six digits. Could you please give me the full eight digit ticket code?",
+   "language": "en",
+   "language_probability": 1.0
+  },
+  {
+   "id": "c026",
+   "lang": "en",
+   "ms": 308.3,
+   "text": "The smallest monthly payment is $105 for 12 months, with the final payment being $95.50. Would you like to set that up?",
+   "language": "en",
+   "language_probability": 1.0
+  },
+  {
+   "id": "c027",
+   "lang": "en",
+   "ms": 301.6,
+   "text": "It was a pleasure helping you, Mr. Jackson. Goodbye and good luck.",
+   "language": "en",
+   "language_probability": 1.0
+  },
+  {
+   "id": "c028",
+   "lang": "en",
+   "ms": 270.0,
+   "text": "That's all set. I've recorded your payment of $105 for Friday, December 18. Would you like me to text you a secure payment link?",
+   "language": "en",
+   "language_probability": 1.0
+  },
+  {
+   "id": "c029",
+   "lang": "en",
+   "ms": 126.1,
+   "text": "Christmas Eve is not a federal public holiday in the USA, so the claim office will be open. Is there anything else I can do for you?",
+   "language": "en",
+   "language_probability": 1.0
+  },
+  {
+   "id": "c030",
+   "lang": "en",
+   "ms": 136.5,
+   "text": "I've sent that link to your phone. We've agreed to a monthly payment of $105 starting this Friday, December 18th. Thank you for your time and have a good day. Goodbye.",
+   "language": "en",
+   "language_probability": 1.0
+  },
+  {
+   "id": "c031",
+   "lang": "en",
+   "ms": 79.9,
+   "text": "I'm sorry I couldn't.",
+   "language": "en",
+   "language_probability": 1.0
+  },
+  {
+   "id": "c032",
+   "lang": "en",
+   "ms": 159.3,
+   "text": "Of course, I'm passing you to a team member now with a short summary so you won't need to repeat yourself.",
+   "language": "en",
+   "language_probability": 1.0
+  },
+  {
+   "id": "c033",
+   "lang": "en",
+   "ms": 321.4,
+   "text": "I can't provide information on credit reports, but I can help you find a way to get this account current. Would you like to hear the payment options?",
+   "language": "en",
+   "language_probability": 1.0
+  },
+  {
+   "id": "c034",
+   "lang": "en",
+   "ms": 676.8,
+   "text": "I can help with that. May I have your full name and which day and time would you prefer? We have appointments Monday to Friday at 09 00 10 30 14 00 and 15 30.",
+   "language": "en",
+   "language_probability": 1.0
+  },
+  {
+   "id": "c035",
+   "lang": "en",
+   "ms": 561.4,
+   "text": "I'm very sorry to hear about your job loss, Jordan. I will make a note of that for you.",
+   "language": "en",
+   "language_probability": 1.0
+  },
+  {
+   "id": "c036",
+   "lang": "en",
+   "ms": 260.8,
+   "text": "Great, for security, could you please tell me your full name and date of birth?",
+   "language": "en",
+   "language_probability": 1.0
+  },
+  {
+   "id": "c037",
+   "lang": "en",
+   "ms": 535.0,
+   "text": "The smallest option is a hardship plan with 12 monthly payments of $105, with the last payment being $95.50. Would that work for you?",
+   "language": "en",
+   "language_probability": 1.0
+  },
+  {
+   "id": "c038",
+   "lang": "vi",
+   "ms": 201.2,
+   "text": "Dạ em, xin lỗi vì sự nhầm lệnh hạ.",
+   "language": "vi",
+   "language_probability": 0.999
+  },
+  {
+   "id": "c039",
+   "lang": "vi",
+   "ms": 590.0,
+   "text": "Và em chào anh chị em là bé tợ lý ấy. Ai của Tài, chính Sơn Ca của cõi này, được ghi âm cho em hỏi em đang nói chuyện với chị Nguyễn Thị Lan, phải không ạ?",
+   "language": "vi",
+   "language_probability": 1.0
+  },
+  {
+   "id": "c040",
+   "lang": "vi",
+   "ms": 384.6,
+   "text": "Dạ quý khách vui lòng đọc lại giúp em. Họ tên đầy đủ của mình, để em hoàn tất việc đặc lịch hẹn ạ.",
+   "language": "vi",
+   "language_probability": 0.999
+  },
+  {
+   "id": "c041",
+   "lang": "vi",
+   "ms": 250.6,
+   "text": "Và em đây à em có thể giúp gì thêm cho quý khách không à?",
+   "language": "vi",
+   "language_probability": 0.999
+  },
+  {
+   "id": "c042",
+   "lang": "vi",
+   "ms": 621.2,
+   "text": "Dạ em, xin lỗi đã làm phiền em, sẽ gọi lại cho chị Lan. Sao em cảm ơn à?",
+   "language": "vi",
+   "language_probability": 0.999
+  },
+  {
+   "id": "c043",
+   "lang": "vi",
+   "ms": 782.7,
+   "text": "Dạ em, xin lỗi, nhưng em cần xác minh danh tính của chị trước. Khi trao đổi chi kiết à chị vui lòng cho em biết. Họ tên đầy đủ và ngày tháng năm sinh của mình dế.",
+   "language": "vi",
+   "language_probability": 1.0
+  },
+  {
+   "id": "c044",
+   "lang": "vi",
+   "ms": 484.9,
+   "text": "Và quý khách vui lòng đọc giúp em 8 chữ số mã vé được in dưới mã vạch để em kiểm tra giúp mình à.",
+   "language": "vi",
+   "language_probability": 1.0
+  },
+  {
+   "id": "c045",
+   "lang": "vi",
+   "ms": 226.7,
+   "text": "Trước khi trao đổi chi tiết em, cần xác nhận là em đang nói chuyện đúng người à.",
+   "language": "vi",
+   "language_probability": 0.999
+  },
+  {
+   "id": "c046",
+   "lang": "vi",
+   "ms": 500.3,
+   "text": "Đạ em đã đi nhận chị Lan, sẽ thanh toán một triệu năm trong bốn mươi, hai nghìn đồng vào thứ sáu ngày hai mươi lăm tháng mười. Hai đạ chị có mũi em gửi linh, thanh toán bảo mật qua tin nhắn cho chị không à.",
+   "language": "vi",
+   "language_probability": 1.0
+  },
+  {
+   "id": "c047",
+   "lang": "vi",
+   "ms": 575.8,
+   "text": "Và sổ số Hoa Mai xin chào quý khách em là Mai trợ lý Tây. Ai cuộc gọi này được ghi âm quý khách cần kiểm tra giá số phải không ạ?",
+   "language": "vi",
+   "language_probability": 0.999
+  },
+  {
+   "id": "c048",
+   "lang": "vi",
+   "ms": 536.9,
+   "text": "Là thông tin chị cung cấp chưa chính xác à, chị vui lòng đọc lại. Giúp em họ tên đầy đủ và này tháng năm sinh của mình nghe.",
+   "language": "vi",
+   "language_probability": 1.0
+  },
+  {
+   "id": "c049",
+   "lang": "vi",
+   "ms": 143.0,
+   "text": "Và em là cợ lý đảo của sổ số Hoàng Mai, nên em không thể thực hiện yêu cầu này được tà quý khách, không muốn tiếp tục đặt lực hẹn lĩnh thưởng hay cần em hỗ trợ gì khác không ạ?",
+   "language": "vi",
+   "language_probability": 1.0
+  },
+  {
+   "id": "c050",
+   "lang": "vi",
+   "ms": 128.1,
+   "text": "Dạ vấn ả, để đảm bảo bảo mật chị vui, lòng cho em. Xin đầy đủ họ tên và ngày tháng năm xin cùng mình nhé.",
+   "language": "vi",
+   "language_probability": 0.999
+  },
+  {
+   "id": "c051",
+   "lang": "vi",
+   "ms": 253.6,
+   "text": "Dạ quý, khách muốn thẹn vào lúc 14, không ngày 25 tháng 12 thứ năm này, đúng không ạ?",
+   "language": "vi",
+   "language_probability": 0.999
+  },
+  {
+   "id": "c052",
+   "lang": "vi",
+   "ms": 363.2,
+   "text": "Dạ vâng, để đảm bảo bảo mật chỉ vui, lòng cho em. Xin thọ tên đầy đủ, và ngày tháng năm xin của mình được không ạ?",
+   "language": "vi",
+   "language_probability": 0.999
+  },
+  {
+   "id": "c053",
+   "lang": "vi",
+   "ms": 312.2,
+   "text": "Và em cảm ơn chị Lan Em gọi về khoản vay tiêu dùng của chị Tài Tài, chính Sơn Ca.",
+   "language": "vi",
+   "language_probability": 0.999
+  },
+  {
+   "id": "c054",
+   "lang": "vi",
+   "ms": 429.9,
+   "text": "Dạ đây là tấn đề công việc cá nhân nên em cần xác minh danh tính của chị trước à chị vui lòng cho em. Xin lại, họ tên đầy đủ và ngày tháng năm, sinh của mình nhé.",
+   "language": "vi",
+   "language_probability": 0.999
+  },
+  {
+   "id": "c055",
+   "lang": "vi",
+   "ms": 364.4,
+   "text": "Và em rất tiếc, nhưng em không thể ghi nhận thông tin này khi chưa xác minh được danh tính ạ chỉ vui lòng cho em. Xin lại, họ tên đầy đủ, vàng này tháng nông sinh của mình nhé.",
+   "language": "vi",
+   "language_probability": 0.999
+  },
+  {
+   "id": "c056",
+   "lang": "vi",
+   "ms": 603.4,
+   "text": "Và phương án trả ít nhất mỗi tháng là gói 10, 2 tháng với số tiền mỗi tháng là 1 triệu 540, 2.000 đồng. Và kỳ cuối là 1 triệu 538.000 đồng. Ả chị con muốn chọn mối này không ạ?",
+   "language": "vi",
+   "language_probability": 0.999
+  },
+  {
+   "id": "c057",
+   "lang": "vi",
+   "ms": 497.9,
+   "text": "Dạ em, xin lỗi vì đã làm phiền anh chị. Hạ em, chào anh chị.",
+   "language": "vi",
+   "language_probability": 0.999
+  },
+  {
+   "id": "c058",
+   "lang": "id",
+   "ms": 263.8,
+   "text": "Mohon maaf datanya, belum sesuai bisa tolong sebutkan kembali nama lengkap dan tanggal lahir Anda.",
+   "language": "id",
+   "language_probability": 0.996
+  },
+  {
+   "id": "c059",
+   "lang": "id",
+   "ms": 250.2,
+   "text": "Tautan pembayaran telah dikirimkan ke nomor ponsel. Anda yang berakhiran satu terima kasih atas kerjasamanya. B.U. Anda telah setuju untuk membayar Rp. 792.000 pada Jumat 18 Desember. Sampai jumpa.",
+   "language": "id",
+   "language_probability": 0.995
+  },
+  {
+   "id": "c060",
+   "lang": "id",
+   "ms": 148.0,
+   "text": "Baik, saya sudah mencatat janji pembayaran Anda sebesar Rp. 792.000 untuk hari Jumat 18 Desember. Apakah Anda ingin saya mengirimkan tautan pembayaran yang aman melalui sus?",
+   "language": "id",
+   "language_probability": 0.997
+  },
+  {
+   "id": "c061",
+   "lang": "id",
+   "ms": 134.1,
+   "text": "Saya turut prihatin mendengar kondisi Anda boleh saya tahu, lebih lanjut mengenai kendala yang Anda alami agar saya bisa membantu mencarikan solusinya.",
+   "language": "id",
+   "language_probability": 0.997
+  },
+  {
+   "id": "c062",
+   "lang": "id",
+   "ms": 126.7,
+   "text": "Baik bolehkah Anda menyebutkan nama, lengkap, dan tanggal lahir Anda untuk kerisikasi?",
+   "language": "id",
+   "language_probability": 0.997
+  },
+  {
+   "id": "c063",
+   "lang": "id",
+   "ms": 393.6,
+   "text": "Oksi cicilan terkecil adalah 6 kali pembayaran bulanan sebesar Rp792.000 dengan pembayaran terakhir sebesar Rp790.000. Apakah Anda tertarik dengan pilihan ini?",
+   "language": "id",
+   "language_probability": 0.997
+  },
+  {
+   "id": "c064",
+   "lang": "id",
+   "ms": 442.7,
+   "text": "Baik mohon sebutkan nama lengkap dan tanggal lahir Anda untuk keperluan kerisikasi.",
+   "language": "id",
+   "language_probability": 0.996
+  },
+  {
+   "id": "c065",
+   "lang": "id",
+   "ms": 334.4,
+   "text": "Baik bolehkah Anda menyebutkan nama, lengkap, dan tanggal lahir Anda untuk proses kerisikasi?",
+   "language": "id",
+   "language_probability": 0.996
+  },
+  {
+   "id": "c066",
+   "lang": "id",
+   "ms": 906.2,
+   "text": "Terima kasih demi saya menghubungi Anda atas nama ban penari terkait. Akun Anda menurut catatan kami. Ketua kredit ban penari Anda dengan nomor akhir 5520 memiliki total tagihan Rp4.750.000 dengan tunggakan Rp950.000. Bagaimana Anda ingin menyelesaikan tunggakan ini?",
+   "language": "id",
+   "language_probability": 0.995
+  },
+  {
+   "id": "c067",
+   "lang": "id",
+   "ms": 331.7,
+   "text": "Baik saya catat, janji pembayaran Anda sebesar Rp396.000 pada hari Jumat 25 Desember. Apakah Anda ingin saya mengirimkan tautan pembayaran yang aman melalui SUS?",
+   "language": "id",
+   "language_probability": 0.996
+  },
+  {
+   "id": "c068",
+   "lang": "id",
+   "ms": 466.9,
+   "text": "Baik, saya sudah mencatat janji pembayaran Anda sebesar Rp792.000 pada hari Jumat 18 Desember. Apakah Anda ingin saya mengirimkan tautan pembayaran yang aman melalui SUS?",
+   "language": "id",
+   "language_probability": 0.997
+  },
+  {
+   "id": "c069",
+   "lang": "id",
+   "ms": 240.2,
+   "text": "Tautan pembayaran sudah saya kirimkan melalui SMS ke nomor Anda yang berakhiran satu Anda telah setuju untuk membayar Rp792.000 pada Jumat 18 Desember. Terima kasih. Selamat siang.",
+   "language": "id",
+   "language_probability": 0.996
+  },
+  {
+   "id": "c070",
+   "lang": "id",
+   "ms": 138.9,
+   "text": "Mohon maaf ini adalah urusan bisnis, pribadi, dan saya perlu melakukan gerifikasi identitas Anda terlebih dahulu. Dan saya bolehkan Anda menyebutkan kembali nama, lengkap, dan tangan lahir Anda.",
+   "language": "id",
+   "language_probability": 0.996
+  },
+  {
+   "id": "c071",
+   "lang": "id",
+   "ms": 146.2,
+   "text": "Anda bisa membayar jumlah tumbakan sebesar Rp. 950.000 atau saldo penuh sebesar Rp. 4.750.000 sekarang. Kami juga menyediakan rencana cicilan 2, 3, 4 atau 6 bulan manakah yang paling sesuai untuk Anda.",
+   "language": "id",
+   "language_probability": 0.997
+  },
+  {
+   "id": "c072",
+   "lang": "id",
+   "ms": 135.1,
+   "text": "Halo, saya Maya, asisten AIDA RINOR TWIN. Seri ces panggilan ini, DICAM. Apakah saya berbicara dengan DEMI, Mestali?",
+   "language": "id",
+   "language_probability": 0.996
+  },
+  {
+   "id": "c073",
+   "lang": "id",
+   "ms": 345.1,
+   "text": "Menurut catatan kami, kaktuk kredit bank kenari Anda dengan nomor akhir 5520 memiliki total tagihan Rp4.750.000 dengan tunggakan Rp950.000 bagaimana Anda ingin menyelesaikan tunggakan ini.",
+   "language": "id",
+   "language_probability": 0.995
+  },
+  {
+   "id": "c074",
+   "lang": "id",
+   "ms": 519.5,
+   "text": "Kicilan terkecil adalah Rp. 396.000 per bulan selama 12 bulan. Dengan pembayaran terakhir sebesar Rp. 394.000 apakah Anda ingin mengambil opsi ini?",
+   "language": "id",
+   "language_probability": 0.997
+  },
+  {
+   "id": "c075",
+   "lang": "id",
+   "ms": 736.8,
+   "text": "Opsi cicilan terkecil adalah 6 kali pembayaran, sebesar Rp792.000 per bulan apakah Anda tertarik dengan pilihan ini, atau ingin opsi lainnya.",
+   "language": "id",
+   "language_probability": 0.998
+  },
+  {
+   "id": "c076",
+   "lang": "id",
+   "ms": 327.5,
+   "text": "Baik bolehkah Anda menyebutkan nama, lengkap, dan tanggal lahir Anda untuk keperluan krisikasi?",
+   "language": "id",
+   "language_probability": 0.998
+  },
+  {
+   "id": "c077",
+   "lang": "id",
+   "ms": 382.3,
+   "text": "Terima kasih Dewi, saya menghubungi Anda atas nama ban kenari terkait akun Anda.",
+   "language": "id",
+   "language_probability": 0.988
+  }
+ ],
+ "gpu_mb": 1454
+}

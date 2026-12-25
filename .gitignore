@@ -24,3 +24,14 @@ backups/
 selfhost/bin/
 selfhost/prices/
 selfhost/queue_vn_check.sh
+
+# ASR test env, clips and logs (results JSON and RESULTS.md are small and may be kept)
+selfhost/.venv-bench/
+selfhost/asr_bench/data/
+selfhost/asr_bench/*.log
+selfhost/asr_bench/results/*_smoke.json
+
+# local benchmark work area (tau2-bench clone, envs, raw runs, BFCL); the published harness is eval/
+benchmarks/
+eval/tau_voice/tau2-bench/
+eval/tau_voice/calls/
