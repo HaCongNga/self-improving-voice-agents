@@ -133,20 +133,31 @@ the single sentences a call is made of. Turbo's decoder is already small.
 ### τ-Voice, a real-time voice benchmark ([eval/tau_voice](eval/tau_voice/README.md))
 
 τ-Voice is from Sierra and Princeton. A simulated customer phones Maya, and Maya must use tools
-and follow a retail policy; a call counts only if the database ends up right. Only the LLM
-changes between rows. This is a pilot: 20 retail tasks, one run each, with Gemma 4 31B bf16 as
-the customer and the judge.
+and follow a retail policy. A call passes only if the database ends up right and, where the task
+asks, Maya told the customer the right facts (graded by a judge LLM). Only the LLM changes between
+rows. This is a pilot: 20 retail tasks, clean audio, one run each, with Gemma 4 31B bf16 as the
+customer and the judge.
 
-| Maya's LLM | Tasks passed | Reply delay, median | Replies cut off |
-|---|---|---|---|
-| Gemma 4 26B-A4B NVFP4 | 12/20 | 2.06 s | 9% |
-| Qwen3.5-9B bf16 | 3/20 | 2.87 s | 45% |
+| Maya's LLM | Tasks passed | Database right | First lookup failed | Reply delay, median | Replies cut off |
+|---|---|---|---|---|---|
+| Gemma 4 31B bf16 | 13/20 | 17/20 | 1/20 calls | 2.80 s | 26% |
+| Gemma 4 26B-A4B NVFP4 | 12/20 | 14/20 | 10/20 calls | 2.06 s | 9% |
+| Gemma 4 31B NVFP4 | 10/20 | 11/20 | 0/20 calls | 3.36 s | 35% |
+| Qwen3.5-9B bf16 | 3/20 | 5/19 | 10/20 calls | 2.87 s | 45% |
 
-- **Hardest part: spelled names and emails.** With both models, the first customer lookup
-  failed in 10 of 20 calls because Whisper misheard spelled letters. "Y-U-S-U-F" became
-  "Youssef", "KOVACS" became "KOVDCS", and "um, mia dot garcia" became "ummia.garcia".
-- **Not comparable to the leaderboard,** which uses a GPT-4.1 customer and ElevenLabs voices.
-  Gemma 4 31B as Maya is not run yet.
+- **Hardest part: spelled names and emails.** Whisper mishears spelled letters: "Y-U-S-U-F"
+  became "Youssef", "KOVACS" became "KOVDCS", and "um, mia dot garcia" became "ummia.garcia".
+  Both 31B models ask the caller to spell the name letter by letter before looking it up, which
+  costs turns but almost never fails.
+- **The top three are close.** With one run of 20 tasks the gaps are within noise: the 31B bf16
+  and the 26B agree on 13 tasks and differ on 7.
+- **A right database is not enough.** The 31B bf16 left the database right in 17 tasks but passed
+  13. In 3 it said there are 12 t-shirt options (12 are listed, 10 in stock), and in 1 it quoted a
+  saving of $40.09 instead of $41.64 (it priced the second-cheapest pet bed).
+- **Reply delays are not comparable between rows:** each run shared the machine with other jobs
+  by a different amount.
+- **Not comparable to the leaderboard,** which uses a GPT-4.1 customer, ElevenLabs voices, all
+  278 tasks and a preset with noise and interruptions.
 - **Next step: this is the evaluation set for self-improvement.** Maya will learn from her failed
   τ-Voice calls, starting with spelled names and emails. A change is kept only if τ-Voice
   improves and the rules engine and compliance tests still pass, so learning can change how
